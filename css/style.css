@@ -1177,3 +1177,16 @@ footer, footer.main-footer {
         width: 100%;
     }
 }
+
+
+/* --- NEW TOOL BADGE --- */
+.status-new {
+    color: var(--neon-green, #00ff66);
+    border: 1px solid rgba(0, 255, 102, 0.45);
+    background: rgba(0, 255, 102, 0.1);
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}

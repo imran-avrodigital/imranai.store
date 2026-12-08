@@ -495,9 +495,7 @@
             const btnGroup = document.getElementById('actionButtons');
             if (btnGroup) {
                 let launchHTML = '';
-                if (tool.links && tool.links.launch && tool.links.launch !== '#') {
-                    launchHTML = `<a href="${tool.links.launch}" target="_blank" rel="noopener" class="cyber-btn"><i class="fa-solid fa-rocket"></i> LAUNCH TOOL APP</a>`;
-                }
+                launchHTML = `<a href="${(tool.links && tool.links.contact) || 'https://www.facebook.com/iamimranai'}" target="_blank" rel="noopener" class="cyber-btn"><i class="fa-brands fa-facebook-f"></i> CONTACT ADMIN</a>`;
                 const githubHTML = `<a href="${tool.links ? tool.links.github : 'https://github.com/iamimranai'}" target="_blank" rel="noopener" class="cyber-btn cyber-btn-outline"><i class="fa-brands fa-github"></i> VIEW REPOSITORY</a>`;
                 btnGroup.innerHTML = `${launchHTML} ${githubHTML}`;
             }
@@ -547,7 +545,7 @@
             const faqContainer = document.getElementById('faqContainer');
             if (faqContainer) {
                 const faqs = details.faqs || [
-                    { q: "How do I get started?", a: "Click the 'LAUNCH TOOL APP' button above to launch the live application." }
+                    { q: "How do I get started?", a: "Click the 'CONTACT ADMIN' button above to message the admin and request access." }
                 ];
 
                 faqContainer.innerHTML = faqs.map(f => `

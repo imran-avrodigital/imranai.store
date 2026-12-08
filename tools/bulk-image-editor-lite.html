@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Lightweight, fast batch image editor for quick jobs: resize, crop, rotate, and convert whole folders of images in a few clicks with a simple, uncluttered interface.">
+    <title>ImranAI Bulk Image Editor Lite // IMRAN AI TOOL DETAILS</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .detail-hero { padding: 50px 20px 30px 20px; max-width: 1300px; margin: 0 auto; }
+        .back-nav-link { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 0.9rem; color: var(--neon-cyan); text-decoration: none; margin-bottom: 25px; transition: transform 0.3s ease; }
+        .back-nav-link:hover { transform: translateX(-5px); color: #ffffff; }
+        
+        .desktop-app-window { background: #080d1a; border: 1px solid var(--neon-cyan); border-radius: 12px; box-shadow: 0 0 45px rgba(0, 243, 255, 0.25); overflow: hidden; margin-bottom: 40px; font-family: var(--font-body); }
+        .desktop-app-topbar { background: #040711; border-bottom: 1px solid var(--border-glow); padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+        .desktop-app-branding { display: flex; align-items: center; gap: 12px; font-family: var(--font-heading); font-size: 1.05rem; font-weight: 800; color: #ffffff; }
+        .app-icon { width: 32px; height: 32px; background: rgba(0,243,255,0.15); border: 1px solid var(--neon-cyan); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: var(--neon-cyan); font-size: 1.1rem; }
+        .desktop-app-status-bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+        .sys-pill { font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-dim); background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.08); }
+        .sys-green { color: var(--neon-green); border-color: rgba(0, 255, 102, 0.3); background: rgba(0, 255, 102, 0.08); }
+        .desktop-app-window-controls { display: flex; align-items: center; gap: 8px; }
+        .win-btn { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); color: #fff; width: 28px; height: 28px; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; cursor: pointer; transition: background 0.2s; }
+        .win-btn:hover { background: rgba(0,243,255,0.3); color: var(--neon-cyan); }
+        .win-close:hover { background: rgba(255,0,85,0.5); color: #fff; }
+
+        .desktop-app-body { display: flex; min-height: 580px; flex-wrap: wrap; }
+        .desktop-sidebar { width: 250px; background: #030611; border-right: 1px solid var(--border-card); padding: 20px 12px; display: flex; flex-direction: column; justify-content: space-between; flex-shrink: 0; }
+        .sidebar-menu { display: flex; flex-direction: column; gap: 8px; }
+        .sidebar-item { background: transparent; border: 1px solid transparent; color: var(--text-dim); padding: 12px 16px; border-radius: 8px; font-family: var(--font-heading); font-size: 0.95rem; text-align: left; cursor: pointer; transition: all 0.25s ease; display: flex; align-items: center; gap: 10px; }
+        .sidebar-item:hover { background: rgba(0, 243, 255, 0.08); color: #fff; border-color: rgba(0,243,255,0.2); }
+        .sidebar-item.active { background: rgba(0, 243, 255, 0.18); color: var(--neon-cyan); border-color: var(--neon-cyan); font-weight: 700; box-shadow: 0 0 15px rgba(0,243,255,0.2); }
+        .sb-icon { font-size: 1.1rem; width: 20px; text-align: center; }
+        .badge-num { background: var(--neon-magenta); color: #fff; font-family: var(--font-mono); font-size: 0.7rem; padding: 2px 7px; border-radius: 10px; margin-left: auto; }
+
+        .desktop-main-content { flex: 1; min-width: 320px; padding: 25px; background: rgba(4, 7, 17, 0.95); overflow-y: auto; }
+        .desktop-tab-pane { display: none; }
+        .desktop-tab-pane.active { display: block; animation: fadeInPane 0.3s ease; }
+        @keyframes fadeInPane { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+        .pane-header { margin-bottom: 20px; border-bottom: 1px solid var(--border-card); padding-bottom: 12px; }
+        .pane-header h2 { font-family: var(--font-heading); font-size: 1.3rem; color: #ffffff; font-weight: 800; }
+        .pane-header p { font-family: var(--font-body); font-size: 0.95rem; color: var(--text-dim); margin-top: 4px; }
+        .pane-card { background: rgba(8, 13, 26, 0.8); border: 1px solid var(--border-card); border-radius: 8px; padding: 20px; }
+
+        .platform-chips-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; font-family: var(--font-mono); font-size: 0.8rem; }
+        .p-chip { background: rgba(0, 243, 255, 0.08); border: 1px solid rgba(0, 243, 255, 0.2); padding: 5px 10px; border-radius: 4px; color: #fff; }
+    </style>
+</head>
+<body>
+    <div id="cyber-cursor"></div>
+    <div id="cyber-cursor-ring"></div>
+    <canvas id="bg-canvas"></canvas>
+    <div class="cyber-grid"></div>
+
+    <!-- MAIN HEADER -->
+    <header class="main-header">
+        <a href="../index.html" class="brand-container">
+            <img src="../assets/logo.svg" alt="Imran AI Logo" class="brand-logo-img">
+            <div class="brand-title">IMRAN <span class="accent-text">AI</span></div>
+        </a>
+
+        <nav class="nav-desktop">
+            <ul class="nav-links">
+                <li><a href="../index.html">HOME</a></li>
+                <li><a href="../tools.html">AI TOOLS</a></li>
+                <li><a href="../portfolio.html">PORTFOLIO</a></li>
+                <li><a href="#terminal">TERMINAL</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="../portfolio.html" class="cyber-btn cyber-btn-sm">
+                <i class="fa-solid fa-user-astronaut"></i> PORTFOLIO
+            </a>
+            <button id="mobileMenuBtn" class="mobile-toggle" aria-label="Toggle Mobile Menu">
+                <i class="fa-solid fa-bars" id="menuBtnIcon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE DRAWER -->
+    <div id="mobileNavDrawer" class="mobile-menu-drawer">
+        <a href="../index.html"><i class="fa-solid fa-house" style="color:var(--neon-cyan)"></i> HOME</a>
+        <a href="../tools.html"><i class="fa-solid fa-microchip" style="color:var(--neon-cyan)"></i> AI TOOLS DIRECTORY</a>
+        <a href="../portfolio.html"><i class="fa-solid fa-user-astronaut" style="color:var(--neon-purple)"></i> DEVELOPER PORTFOLIO</a>
+        <a href="#terminal"><i class="fa-solid fa-terminal" style="color:var(--neon-green)"></i> CYBER TERMINAL</a>
+        <a href="#contact"><i class="fa-solid fa-envelope" style="color:var(--neon-green)"></i> CONTACT & WORK</a>
+    </div>
+
+    <main class="detail-hero">
+        <a href="../tools.html" class="back-nav-link">
+            <i class="fa-solid fa-arrow-left"></i> BACK TO ALL AI TOOLS DIRECTORY
+        </a>
+
+        <!-- TOOL HEADER CARD -->
+        <div class="tool-header-card tilt-card scroll-reveal">
+            <div class="detail-header-top">
+                <div class="detail-icon-title">
+                    <div class="detail-icon-box">
+                        <i class="fa-solid fa-image"></i>
+                    </div>
+                    <div>
+                        <h1 class="detail-title">ImranAI Bulk Image Editor Lite</h1>
+                        <div class="status-badge status-new" style="display:inline-block; margin-top:6px;">NEW</div>
+                    </div>
+                </div>
+                <div class="btn-group" style="margin:0;">
+                    <a href="https://www.facebook.com/iamimranai" target="_blank" rel="noopener" class="cyber-btn"><i class="fa-brands fa-facebook-f"></i> CONTACT ADMIN</a>
+                    <a href="mailto:imran.avrodigital.co@gmail.com" class="cyber-btn cyber-btn-outline"><i class="fa-solid fa-envelope"></i> EMAIL ADMIN</a>
+                </div>
+            </div>
+            <div class="detail-subtitle">Fast, Simple Batch Image Editing for Everyday Jobs</div>
+            <p class="detail-desc">ImranAI Bulk Image Editor Lite is the quick, no-fuss edition of the batch editor. It keeps the most useful bulk actions and removes the complexity, so everyday image jobs take a few clicks instead of a long setup.</p>
+            <div class="tag-pills"><span class="tag-pill">Lite Edition</span><span class="tag-pill">Quick Resize</span><span class="tag-pill">Batch Convert</span><span class="tag-pill">Simple UI</span></div>
+        </div>
+
+        <!-- TOOL OVERVIEW (enriched) -->
+        <section class="section-wrapper" data-enriched="1">
+            <div class="section-header">
+                <span class="section-tag">// TOOL OVERVIEW</span>
+                <h2 class="section-title">ABOUT <span>THIS TOOL</span></h2>
+            </div>
+            <div class="hud-card tilt-card scroll-reveal">
+                <p style="color:var(--text-dim); font-size:1.05rem; line-height:1.8; margin-bottom:16px;">Not every job needs a full editing studio. Often you just need to shrink a folder of photos, crop them to the same shape, rotate a few, or convert them to another format. Bulk Image Editor Lite is built for those quick, common tasks.</p><p style="color:var(--text-dim); font-size:1.05rem; line-height:1.8; margin-bottom:16px;">The interface is deliberately simple. You add your images, choose a small set of actions, and run the batch. There are fewer options to learn and fewer decisions to make, which means you can get from a messy folder to a clean, consistent set in very little time.</p><p style="color:var(--text-dim); font-size:1.05rem; line-height:1.8; margin-bottom:16px;">It is also light on system resources, so it runs comfortably on modest computers. When you later need more advanced controls such as color correction or watermarking, the full Bulk Image Editing Studio is there for the bigger jobs.</p>
+            </div>
+        </section>
+
+        <!-- KEY FEATURES -->
+        <section class="section-wrapper">
+            <div class="section-header">
+                <span class="section-tag">// CAPABILITIES</span>
+                <h2 class="section-title">KEY <span>FEATURES</span></h2>
+            </div>
+            <div class="features-grid">
+            <div class="feature-card tilt-card scroll-reveal">
+                <div class="tool-icon-box" style="margin-bottom:14px;"><i class="fa-solid fa-bolt"></i></div>
+                <h3 class="step-title">Quick to Learn and Use</h3>
+                <p class="step-desc">A clean, uncluttered interface that gets you from folder to finished images in a few clicks.</p>
+            </div>
+            <div class="feature-card tilt-card scroll-reveal">
+                <div class="tool-icon-box" style="margin-bottom:14px;"><i class="fa-solid fa-compress"></i></div>
+                <h3 class="step-title">Batch Resize</h3>
+                <p class="step-desc">Shrink or scale an entire folder of images to the dimensions you need.</p>
+            </div>
+            <div class="feature-card tilt-card scroll-reveal">
+                <div class="tool-icon-box" style="margin-bottom:14px;"><i class="fa-solid fa-crop-simple"></i></div>
+                <h3 class="step-title">Batch Crop and Rotate</h3>
+                <p class="step-desc">Give every image the same crop shape, and rotate those that need it.</p>
+            </div>
+            <div class="feature-card tilt-card scroll-reveal">
+                <div class="tool-icon-box" style="margin-bottom:14px;"><i class="fa-solid fa-repeat"></i></div>
+                <h3 class="step-title">Format Conversion</h3>
+                <p class="step-desc">Convert a whole folder to another common image format in one run.</p>
+            </div>
+            <div class="feature-card tilt-card scroll-reveal">
+                <div class="tool-icon-box" style="margin-bottom:14px;"><i class="fa-solid fa-feather"></i></div>
+                <h3 class="step-title">Lightweight Performance</h3>
+                <p class="step-desc">Runs smoothly even on modest computers and handles large folders without fuss.</p>
+            </div>
+            <div class="feature-card tilt-card scroll-reveal">
+                <div class="tool-icon-box" style="margin-bottom:14px;"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3 class="step-title">Originals Stay Safe</h3>
+                <p class="step-desc">Edited images are saved separately, leaving your source files untouched.</p>
+            </div>
+            </div>
+        </section>
+
+        <!-- USE CASES -->
+        <section class="section-wrapper">
+            <div class="section-header">
+                <span class="section-tag">// WHO IT IS FOR</span>
+                <h2 class="section-title">REAL-WORLD <span>USE CASES</span></h2>
+            </div>
+            <div class="features-grid">
+            <div class="feature-card tilt-card scroll-reveal">
+                <div class="tool-icon-box" style="margin-bottom:14px;"><i class="fa-solid fa-bullseye"></i></div>
+                <h3 class="step-title">Quick Photo Prep</h3>
+                <p class="step-desc">Resize a folder of photos for email, upload, or web use in a moment.</p>
+            </div>
+            <div class="feature-card tilt-card scroll-reveal">
+                <div class="tool-icon-box" style="margin-bottom:14px;"><i class="fa-solid fa-bullseye"></i></div>
+                <h3 class="step-title">Consistent Thumbnails</h3>
+                <p class="step-desc">Crop and scale many images to the same size and shape.</p>
+            </div>
+            <div class="feature-card tilt-card scroll-reveal">
+                <div class="tool-icon-box" style="margin-bottom:14px;"><i class="fa-solid fa-bullseye"></i></div>
+                <h3 class="step-title">Format Switching</h3>
+                <p class="step-desc">Convert a set of images to the format a platform or client requires.</p>
+            </div>
+            <div class="feature-card tilt-card scroll-reveal">
+                <div class="tool-icon-box" style="margin-bottom:14px;"><i class="fa-solid fa-bullseye"></i></div>
+                <h3 class="step-title">Everyday Office Tasks</h3>
+                <p class="step-desc">Handle common bulk image jobs without learning a complex editor.</p>
+            </div>
+            </div>
+        </section>
+
+        <!-- STEP BY STEP WORKFLOW GUIDE -->
+        <section class="section-wrapper">
+            <div class="section-header">
+                <span class="section-tag">// STEP-BY-STEP WORKFLOW</span>
+                <h2 class="section-title">HOW IT <span>WORKS</span></h2>
+                <p class="section-desc">Follow these stages to go from setup to finished results.</p>
+            </div>
+            <div class="usage-steps-grid">
+        <div class="step-card tilt-card scroll-reveal">
+            <div class="step-badge">01</div>
+            <h3 class="step-title">Add Your Images</h3>
+            <p class="step-desc">Choose the folder or images you want to edit.</p>
+        </div>
+    
+        <div class="step-card tilt-card scroll-reveal">
+            <div class="step-badge">02</div>
+            <h3 class="step-title">Pick the Actions</h3>
+            <p class="step-desc">Select resize, crop, rotate, or convert, and set simple values.</p>
+        </div>
+    
+        <div class="step-card tilt-card scroll-reveal">
+            <div class="step-badge">03</div>
+            <h3 class="step-title">Choose the Output Folder</h3>
+            <p class="step-desc">Decide where the finished images should be saved.</p>
+        </div>
+    
+        <div class="step-card tilt-card scroll-reveal">
+            <div class="step-badge">04</div>
+            <h3 class="step-title">Run the Batch</h3>
+            <p class="step-desc">Start the job and let the editor process every image.</p>
+        </div>
+    
+        <div class="step-card tilt-card scroll-reveal">
+            <div class="step-badge">05</div>
+            <h3 class="step-title">Check and Use Your Images</h3>
+            <p class="step-desc">Open the output folder and use your finished set.</p>
+        </div>
+    
+            </div>
+        </section>
+
+        <!-- TECHNICAL SPECS -->
+        <section class="section-wrapper">
+            <div class="section-header">
+                <span class="section-tag">// AT A GLANCE</span>
+                <h2 class="section-title">TOOL <span>SPECIFICATIONS</span></h2>
+            </div>
+            <div class="hud-card tilt-card scroll-reveal">
+                <div class="specs-grid">
+        <div class="spec-item">
+            <div class="spec-label">Tool Type</div>
+            <div class="spec-value">Batch Image Editor (Lite Edition)</div>
+        </div>
+    
+        <div class="spec-item">
+            <div class="spec-label">Edits</div>
+            <div class="spec-value">Resize, crop, rotate, convert</div>
+        </div>
+    
+        <div class="spec-item">
+            <div class="spec-label">Interface</div>
+            <div class="spec-value">Simple, minimal, few settings</div>
+        </div>
+    
+        <div class="spec-item">
+            <div class="spec-label">Performance</div>
+            <div class="spec-value">Lightweight and fast</div>
+        </div>
+    
+        <div class="spec-item">
+            <div class="spec-label">Originals</div>
+            <div class="spec-value">Source images are kept untouched</div>
+        </div>
+    
+        <div class="spec-item">
+            <div class="spec-label">Access</div>
+            <div class="spec-value">Contact admin to get the tool</div>
+        </div>
+    
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQS -->
+        <section class="section-wrapper">
+            <div class="section-header">
+                <span class="section-tag">// KNOWLEDGE BASE</span>
+                <h2 class="section-title">FREQUENTLY ASKED <span>QUESTIONS</span></h2>
+            </div>
+            <div>
+        <div class="faq-item tilt-card scroll-reveal">
+            <div class="faq-q"><i class="fa-solid fa-circle-question"></i> What is Bulk Image Editor Lite?</div>
+            <div class="faq-a">It is a lightweight batch image editor for quick, common jobs such as resizing, cropping, rotating, and converting folders of images.</div>
+        </div>
+    
+        <div class="faq-item tilt-card scroll-reveal">
+            <div class="faq-q"><i class="fa-solid fa-circle-question"></i> How is it different from the Bulk Image Editing Studio?</div>
+            <div class="faq-a">Lite is simpler and faster for everyday tasks. The Studio is the full edition with more controls for demanding projects.</div>
+        </div>
+    
+        <div class="faq-item tilt-card scroll-reveal">
+            <div class="faq-q"><i class="fa-solid fa-circle-question"></i> Does it overwrite my original images?</div>
+            <div class="faq-a">No. Finished images are saved to a separate output folder.</div>
+        </div>
+    
+        <div class="faq-item tilt-card scroll-reveal">
+            <div class="faq-q"><i class="fa-solid fa-circle-question"></i> Is it hard to learn?</div>
+            <div class="faq-a">No. The interface is intentionally simple, with only the most useful actions and a few settings.</div>
+        </div>
+    
+        <div class="faq-item tilt-card scroll-reveal">
+            <div class="faq-q"><i class="fa-solid fa-circle-question"></i> How do I get it?</div>
+            <div class="faq-a">There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access.</div>
+        </div>
+    
+            </div>
+        </section>
+
+        <!-- GET ACCESS CTA -->
+        <section class="section-wrapper">
+            <div class="hud-card tilt-card scroll-reveal" style="text-align:center;">
+                <span class="section-tag">// GET ACCESS</span>
+                <h2 class="section-title" style="margin:10px 0;">WANT <span>IMRANAI BULK IMAGE EDITOR LITE</span>?</h2>
+                <p style="color:var(--text-dim); max-width:720px; margin:0 auto 22px auto; line-height:1.7;">There is no public web app live right now. Message the admin on Facebook to ask about access, pricing, or a demo, or send an email and Imran will get back to you.</p>
+                <div class="btn-group" style="justify-content:center;">
+                    <a href="https://www.facebook.com/iamimranai" target="_blank" rel="noopener" class="cyber-btn"><i class="fa-brands fa-facebook-f"></i> CONTACT ADMIN</a>
+                    <a href="mailto:imran.avrodigital.co@gmail.com" class="cyber-btn cyber-btn-outline"><i class="fa-solid fa-envelope"></i> EMAIL ADMIN</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TERMINAL -->
+        <section id="terminal" class="section-wrapper">
+            <div class="section-header">
+                <span class="section-tag">// INTERACTIVE SHELL</span>
+                <h2 class="section-title">CYBER TERMINAL <span>CONSOLE</span></h2>
+            </div>
+            <div class="terminal-card tilt-card scroll-reveal">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div></div>
+                    <div class="terminal-title">imranai@store:~ (IMRAN AI OS v3.0)</div>
+                </div>
+                <div class="terminal-body" id="term-body">
+                    <div class="term-line"><span class="term-prompt">IMRAN AI OS v3.0</span> - Inspection active for <span style="color:var(--neon-cyan);">ImranAI Bulk Image Editor Lite</span></div>
+                    <div class="term-line">Type <span class="term-prompt">help</span> for commands.</div>
+                </div>
+                <div class="term-input-wrapper">
+                    <span class="term-prompt">imranai@store:~$</span>
+                    <input type="text" id="term-input" class="terminal-input" placeholder="Type command...">
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section-wrapper">
+            <div class="section-header">
+                <span class="section-tag">// CONNECT & COLLABORATE</span>
+                <h2 class="section-title">CONTACT <span>IMRAN NAZIR</span></h2>
+            </div>
+            <div class="contact-card tilt-card scroll-reveal">
+                <form id="portfolioContactForm" action="https://formsubmit.co/ajax/imran.avrodigital.co@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="🚀 Enterprise Inquiry regarding ImranAI Bulk Image Editor Lite">
+                    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:20px;">
+                        <div class="form-group"><label class="form-label">YOUR NAME</label><input type="text" name="name" class="form-control" placeholder="John Doe" required></div>
+                        <div class="form-group"><label class="form-label">YOUR EMAIL</label><input type="email" name="email" class="form-control" placeholder="imran.avrodigital.co@gmail.com" required></div>
+                    </div>
+                    <div class="form-group"><label class="form-label">MESSAGE</label><textarea name="message" class="form-control" placeholder="Questions about ImranAI Bulk Image Editor Lite..." required></textarea></div>
+                    <button type="submit" id="submitBtn" class="cyber-btn" style="width:100%; justify-content:center;"><i class="fa-solid fa-paper-plane"></i> SEND MESSAGE TO IMRAN NAZIR</button>
+                    <div id="formStatusMsg" style="margin-top:15px; text-align:center; font-family:var(--font-mono); display:none;"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER WITH CENTERED BRAND LOGO & COPYRIGHT -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div style="display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:10px;">
+                <img src="../assets/logo.svg" alt="Imran AI Logo" style="height:30px;">
+                <span style="font-family:var(--font-heading); font-size:1.15rem; color:#fff;">IMRAN <span style="color:var(--neon-cyan);">AI</span></span>
+            </div>
+            <div>&copy; 2026 IMRAN NAZIR // AI TOOLS ECOSYSTEM & PORTFOLIO.</div>
+        </div>
+    </footer>
+
+    <script src="../js/particles.js"></script>
+    <script src="../js/app.js"></script>
+    <script>
+        function copyToClipboard(elementId) {
+            const text = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                alert('✓ Content copied to clipboard!');
+            }).catch(() => {
+                alert('Failed to copy. Please select and copy manually.');
+            });
+        }
+
+            </script>
+</body>
+</html>

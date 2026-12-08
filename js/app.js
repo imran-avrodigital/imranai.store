@@ -436,6 +436,7 @@ function initContactForm() {
 }
 
 /* --- AI TOOLS STORE CATALOG --- */
+const ADMIN_FB_URL = 'https://www.facebook.com/iamimranai';
 let allToolsData = [];
 
 async function initToolsCatalog() {
@@ -462,6 +463,8 @@ async function initToolsCatalog() {
     }
 
     if (catalogGrid) {
+        const allChip = document.querySelector('.chip-btn[data-filter="all"]');
+        if (allChip) allChip.textContent = `ALL TOOLS (${allToolsData.length})`;
         renderCatalogGrid(catalogGrid, allToolsData);
         setupFilterListeners(catalogGrid);
     }
@@ -488,7 +491,6 @@ function observeDynamicCards(container) {
 
 function createToolCardHTML(tool, index = 0) {
     const detailUrl = tool.links && tool.links.detail ? tool.links.detail : `./tools/${tool.id}.html`;
-    const launchUrl = tool.links && tool.links.launch ? tool.links.launch : '#';
     const statusClass = tool.statusClass || 'status-live';
     const icon = tool.icon || 'fa-solid fa-cube';
     const tags = tool.tags || [];
@@ -503,13 +505,8 @@ function createToolCardHTML(tool, index = 0) {
     ];
     const animClass = animClasses[index % animClasses.length];
 
-    const modalTriggerHTML = (launchUrl && launchUrl.startsWith('#modal'))
-        ? `onclick="event.stopPropagation(); document.querySelector('${launchUrl}').classList.add('active');"`
-        : `onclick="event.stopPropagation(); window.location.href='${launchUrl}#live-app-section';"`;
-
-    const launchBtnHTML = (launchUrl && launchUrl !== '#') 
-        ? `<a href="${launchUrl}#live-app-section" class="cyber-btn cyber-btn-sm" ${modalTriggerHTML}><i class="fa-solid fa-rocket"></i> LAUNCH WEB APP</a>`
-        : '';
+    const contactUrl = (tool.links && tool.links.contact) ? tool.links.contact : ADMIN_FB_URL;
+    const launchBtnHTML = `<a href="${contactUrl}" target="_blank" rel="noopener" class="cyber-btn cyber-btn-sm" onclick="event.stopPropagation();"><i class="fa-brands fa-facebook-f"></i> CONTACT ADMIN</a>`;
 
     return `
         <div class="tool-card tilt-card ${animClass}" onclick="window.location.href='${detailUrl}';">

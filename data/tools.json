@@ -8,29 +8,161 @@
     "status": "LIVE APP",
     "statusClass": "status-live",
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "tags": ["FastAPI", "React", "Reverse Prompting", "TTS", "FFmpeg"],
+    "tags": [
+      "FastAPI",
+      "React",
+      "Reverse Prompting",
+      "TTS",
+      "FFmpeg"
+    ],
     "links": {
       "detail": "./tools/imranai-video-studio.html",
-      "launch": "./tools/imranai-video-studio.html",
+      "contact": "https://www.facebook.com/iamimranai",
       "github": "https://github.com/iamimranai"
     },
     "fullDetails": {
       "subtitle": "Comprehensive AI Video Creation & Reverse Engineering Engine",
       "overview": "ImranAI Video & Reverse Prompt Studio is a professional-grade full-stack web application engineered to streamline the creation and reverse engineering of AI-generated video content. By combining computer vision analysis with advanced LLM prompting and voice synthesis, it allows creators to take any reference video, extract its exact prompt mechanics, and automatically render brand new AI video scenes.",
       "howToUse": [
-        { "step": "01", "title": "Upload Reference Video or Script", "description": "Drag and drop any sample video clip or paste your raw text script into the workspace timeline." },
-        { "step": "02", "title": "Run Reverse Video Prompting", "description": "Trigger vision AI frame extraction to break down lighting, camera angles, motion vectors, and style prompts." },
-        { "step": "03", "title": "Synthesize Voice & Render Video", "description": "Choose from ElevenLabs neural voice profiles, auto-generate burned-in captions, and export high-definition video." }
+        {
+          "step": "01",
+          "title": "Upload Reference Video or Script",
+          "description": "Drag and drop any sample video clip or paste your raw text script into the workspace timeline."
+        },
+        {
+          "step": "02",
+          "title": "Run Reverse Video Prompting",
+          "description": "Trigger vision AI frame extraction to break down lighting, camera angles, motion vectors, and style prompts."
+        },
+        {
+          "step": "03",
+          "title": "Synthesize Voice & Render Video",
+          "description": "Choose from ElevenLabs neural voice profiles, auto-generate burned-in captions, and export high-definition video."
+        },
+        {
+          "step": "04",
+          "title": "Fine-Tune on the Timeline",
+          "description": "Adjust clip order, timing, music, and subtitle layers until the pacing feels right."
+        },
+        {
+          "step": "05",
+          "title": "Review and Re-Render",
+          "description": "Preview the result, tweak prompts or voices if needed, and render again until you are happy."
+        }
       ],
       "specs": [
-        { "label": "Backend Framework", "value": "Python FastAPI & Uvicorn" },
-        { "label": "Frontend Framework", "value": "React 18 + TypeScript + Vite" },
-        { "label": "Voice Synthesis Engine", "value": "ElevenLabs API & Edge TTS" },
-        { "label": "Video Processing Engine", "value": "FFmpeg & MoviePy Pipelines" }
+        {
+          "label": "Backend Framework",
+          "value": "Python FastAPI & Uvicorn"
+        },
+        {
+          "label": "Frontend Framework",
+          "value": "React 18 + TypeScript + Vite"
+        },
+        {
+          "label": "Voice Synthesis Engine",
+          "value": "ElevenLabs API & Edge TTS"
+        },
+        {
+          "label": "Video Processing Engine",
+          "value": "FFmpeg & MoviePy Pipelines"
+        },
+        {
+          "label": "Core Workflow",
+          "value": "Reference video to prompt to new scene"
+        },
+        {
+          "label": "Output",
+          "value": "High-definition video with captions"
+        },
+        {
+          "label": "Editing",
+          "value": "Multi-track audio and video timeline"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
       ],
       "faqs": [
-        { "q": "What is reverse video prompting?", "a": "Reverse video prompting analyzes existing video frames using computer vision to reverse-engineer the text prompts and camera motions that created them." },
-        { "q": "Can I export multi-track timelines?", "a": "Yes, the studio includes a multi-track audio/video editor supporting background music, voiceover tracks, and subtitle overlays." }
+        {
+          "q": "What is reverse video prompting?",
+          "a": "Reverse video prompting analyzes existing video frames using computer vision to reverse-engineer the text prompts and camera motions that created them."
+        },
+        {
+          "q": "Can I export multi-track timelines?",
+          "a": "Yes, the studio includes a multi-track audio/video editor supporting background music, voiceover tracks, and subtitle overlays."
+        },
+        {
+          "q": "Do I need to write a script first?",
+          "a": "No. You can start from a reference video, from a pasted script, or from a rough idea, depending on your workflow."
+        },
+        {
+          "q": "Can I choose the narration voice?",
+          "a": "Yes. You can pick from the available neural voice profiles and preview them before rendering."
+        },
+        {
+          "q": "Can I add background music?",
+          "a": "Yes. The timeline supports separate tracks for voiceover, music, and subtitles."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ],
+      "longDescription": [
+        "Video Studio brings the whole creation loop into one workspace. You can start from a reference clip or a plain script, understand how that video was made, and turn what you learn into new scenes without bouncing between separate apps.",
+        "Reverse prompting is the heart of the tool. By analysing frames for lighting, camera angle, motion, and style, it turns finished footage into prompt language you can reuse, adjust, and apply to fresh generations. Voice synthesis and a multi-track timeline then let you finish the piece with narration, music, and captions in the same place."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-eye",
+          "title": "Reverse Video Prompting",
+          "desc": "Break a reference video down into lighting, camera, motion, and style prompts you can reuse."
+        },
+        {
+          "icon": "fa-solid fa-microphone-lines",
+          "title": "Neural Voice Synthesis",
+          "desc": "Add natural voiceovers using ElevenLabs and Edge TTS voice options."
+        },
+        {
+          "icon": "fa-solid fa-timeline",
+          "title": "Multi-Track Timeline",
+          "desc": "Arrange video, voiceover, music, and subtitle layers on a single timeline."
+        },
+        {
+          "icon": "fa-solid fa-closed-captioning",
+          "title": "Burned-In Captions",
+          "desc": "Generate captions automatically and render them into the final video."
+        },
+        {
+          "icon": "fa-solid fa-scroll",
+          "title": "Script-to-Video Workflow",
+          "desc": "Paste a script and turn it into scenes with matching narration."
+        },
+        {
+          "icon": "fa-solid fa-film",
+          "title": "High-Definition Export",
+          "desc": "Render the finished project as a clean, high-definition video file."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Creators Studying What Works",
+          "desc": "Understand the visual style behind a clip you admire and apply the same approach to your own original videos."
+        },
+        {
+          "title": "Faceless Channels",
+          "desc": "Produce narrated videos from scripts without filming anything yourself."
+        },
+        {
+          "title": "Agencies and Studios",
+          "desc": "Speed up concept testing by turning prompts and scripts into draft scenes quickly."
+        },
+        {
+          "title": "Educators and Explainers",
+          "desc": "Build narrated, captioned lesson videos from written material."
+        }
       ]
     }
   },
@@ -43,29 +175,157 @@
     "status": "LIVE APP",
     "statusClass": "status-live",
     "icon": "fa-solid fa-download",
-    "tags": ["yt-dlp", "Python", "4K Downloader", "MP3 Extractor", "Multi-Platform"],
+    "tags": [
+      "yt-dlp",
+      "Python",
+      "4K Downloader",
+      "MP3 Extractor",
+      "Multi-Platform"
+    ],
     "links": {
       "detail": "./tools/imranai-social-video-downloader.html",
-      "launch": "./tools/imranai-social-video-downloader.html",
+      "contact": "https://www.facebook.com/iamimranai",
       "github": "https://github.com/iamimranai"
     },
     "fullDetails": {
       "subtitle": "Universal Multi-Platform 4K Video & Audio Extraction Suite",
       "overview": "ImranAI Social Media Video Downloader is a high-speed media extraction engine supporting 17+ major video and audio streaming platforms. Built with curl_cffi and yt-dlp engines, it strips tracking tokens, parses direct CDN media links, and extracts 4K MP4 videos or 320kbps MP3 audio streams in seconds.",
       "howToUse": [
-        { "step": "01", "title": "Paste Social Media Link", "description": "Paste any video or post URL from YouTube, TikTok, Instagram, Facebook, or Twitter into the input bar." },
-        { "step": "02", "title": "Select Output Quality & Format", "description": "Choose between 4K Ultra HD, 1080p Full HD, 720p HD, or 320kbps MP3 Audio Only." },
-        { "step": "03", "title": "Extract & Download Media Stream", "description": "Click Extract Media to generate direct high-speed CDN download links." }
+        {
+          "step": "01",
+          "title": "Paste Social Media Link",
+          "description": "Paste any video or post URL from YouTube, TikTok, Instagram, Facebook, or Twitter into the input bar."
+        },
+        {
+          "step": "02",
+          "title": "Select Output Quality & Format",
+          "description": "Choose between 4K Ultra HD, 1080p Full HD, 720p HD, or 320kbps MP3 Audio Only."
+        },
+        {
+          "step": "03",
+          "title": "Extract & Download Media Stream",
+          "description": "Click Extract Media to generate direct high-speed CDN download links."
+        },
+        {
+          "step": "04",
+          "title": "Preview and Verify",
+          "description": "Check the resolved title and thumbnail to make sure you picked the right video."
+        },
+        {
+          "step": "05",
+          "title": "Save and Organize",
+          "description": "Download the file and store it in the folder you use for your projects."
+        }
       ],
       "specs": [
-        { "label": "Supported Networks", "value": "YouTube, TikTok, Instagram, FB, Twitter/X, Pinterest, Reddit, Threads, Vimeo, Twitch" },
-        { "label": "Format Options", "value": "4K MP4, 1080p HD, 720p, MP3 Audio (320kbps)" },
-        { "label": "Extraction Engine", "value": "yt-dlp + FFmpeg + curl_cffi Bypass" },
-        { "label": "Processing Speed", "value": "Sub-Second Link Resolution" }
+        {
+          "label": "Supported Networks",
+          "value": "YouTube, TikTok, Instagram, FB, Twitter/X, Pinterest, Reddit, Threads, Vimeo, Twitch"
+        },
+        {
+          "label": "Format Options",
+          "value": "4K MP4, 1080p HD, 720p, MP3 Audio (320kbps)"
+        },
+        {
+          "label": "Extraction Engine",
+          "value": "yt-dlp + FFmpeg + curl_cffi Bypass"
+        },
+        {
+          "label": "Processing Speed",
+          "value": "Sub-Second Link Resolution"
+        },
+        {
+          "label": "Audio Output",
+          "value": "High-quality MP3 extraction"
+        },
+        {
+          "label": "Input",
+          "value": "Public video or post links"
+        },
+        {
+          "label": "Best For",
+          "value": "Backups and permitted source material"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
       ],
       "faqs": [
-        { "q": "Does this downloader support watermarked videos like TikTok?", "a": "Yes! The downloader automatically strips watermarks from TikTok and Instagram Reels for clean HD output." },
-        { "q": "Can I extract audio only?", "a": "Yes, you can extract high-fidelity 320kbps MP3 or M4A audio tracks from any supported video." }
+        {
+          "q": "Does this downloader support watermarked videos like TikTok?",
+          "a": "Yes! The downloader automatically strips watermarks from TikTok and Instagram Reels for clean HD output."
+        },
+        {
+          "q": "Can I extract audio only?",
+          "a": "Yes, you can extract high-fidelity 320kbps MP3 or M4A audio tracks from any supported video."
+        },
+        {
+          "q": "Which quality options are available?",
+          "a": "You can choose 4K, 1080p, 720p, or audio-only, depending on what the source video offers."
+        },
+        {
+          "q": "Is it legal to download any video?",
+          "a": "Only download content you own, have permission to use, or are otherwise allowed to save. Always respect the platform's terms and the creator's rights."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ],
+      "longDescription": [
+        "The Social Media Video Downloader is a fast media extraction tool that works with a long list of major video and audio platforms. You paste a link, choose the quality you want, and it resolves the media so you can save it.",
+        "It is designed for speed and clarity: quality choices are listed in plain language, audio-only extraction is built in, and results appear in moments. It is intended for saving content you own, have permission to use, or are otherwise allowed to download."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-link",
+          "title": "Paste-and-Go Links",
+          "desc": "Drop in a video or post link and the tool detects the platform automatically."
+        },
+        {
+          "icon": "fa-solid fa-globe",
+          "title": "Wide Platform Support",
+          "desc": "Works with YouTube, TikTok, Instagram, Facebook, Twitter/X, Pinterest, Reddit, Threads, and more."
+        },
+        {
+          "icon": "fa-solid fa-film",
+          "title": "Quality Choices",
+          "desc": "Choose from 4K, 1080p, 720p, or audio-only output."
+        },
+        {
+          "icon": "fa-solid fa-music",
+          "title": "Audio Extraction",
+          "desc": "Save just the audio track as a high-quality MP3 when you do not need the video."
+        },
+        {
+          "icon": "fa-solid fa-droplet-slash",
+          "title": "Clean Output",
+          "desc": "Get video output without extra overlays where the source provides a clean version."
+        },
+        {
+          "icon": "fa-solid fa-gauge-high",
+          "title": "Fast Link Resolution",
+          "desc": "Links are resolved in moments so you spend less time waiting."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Backing Up Your Own Content",
+          "desc": "Save copies of videos you posted on social platforms."
+        },
+        {
+          "title": "Editors and Creators",
+          "desc": "Collect permitted source clips and audio for editing projects."
+        },
+        {
+          "title": "Research and Reference",
+          "desc": "Keep reference material you are allowed to save for offline viewing."
+        },
+        {
+          "title": "Audio Collection",
+          "desc": "Extract talks, interviews, or your own podcasts as audio files."
+        }
       ]
     }
   },
@@ -78,28 +338,156 @@
     "status": "LIVE APP",
     "statusClass": "status-live",
     "icon": "fa-solid fa-clapperboard",
-    "tags": ["Python", "Playwright", "Auto-Editor", "Shorts"],
+    "tags": [
+      "Python",
+      "Playwright",
+      "Auto-Editor",
+      "Shorts"
+    ],
     "links": {
       "detail": "./tools/dola-auto-video-generator.html",
-      "launch": "./tools/dola-auto-video-generator.html",
+      "contact": "https://www.facebook.com/iamimranai",
       "github": "https://github.com/iamimranai"
     },
     "fullDetails": {
       "subtitle": "High-Volume Automated Short Video Production Pipeline",
       "overview": "Dola AI Engine is designed for viral content channels requiring high-volume video production. It parses scripts into timed scenes, queries royalty-free media libraries, synthesizes natural speech, and outputs fully rendered 9:16 vertical video shorts ready for YouTube Shorts, TikTok, and Instagram Reels.",
       "howToUse": [
-        { "step": "01", "title": "Provide Script or Article URL", "description": "Paste your text topic or URL; Dola automatically generates a structured storyboard." },
-        { "step": "02", "title": "Select Visual & Voice Preset", "description": "Choose voice accent, background music genre, and subtitle typography." },
-        { "step": "03", "title": "Batch Render & Export", "description": "Render 10+ short videos simultaneously in cloud GPU workers." }
+        {
+          "step": "01",
+          "title": "Provide Script or Article URL",
+          "description": "Paste your text topic or URL; Dola automatically generates a structured storyboard."
+        },
+        {
+          "step": "02",
+          "title": "Select Visual & Voice Preset",
+          "description": "Choose voice accent, background music genre, and subtitle typography."
+        },
+        {
+          "step": "03",
+          "title": "Batch Render & Export",
+          "description": "Render 10+ short videos simultaneously in cloud GPU workers."
+        },
+        {
+          "step": "04",
+          "title": "Review the Storyboard",
+          "description": "Check scene order, visuals, and wording before rendering the whole batch."
+        },
+        {
+          "step": "05",
+          "title": "Export and Publish",
+          "description": "Download the finished videos and upload them to your channels."
+        }
       ],
       "specs": [
-        { "label": "Target Aspect Ratio", "value": "9:16 Vertical (Shorts/TikTok)" },
-        { "label": "Render Speed", "value": "< 45 Seconds Per Short" },
-        { "label": "Subtitle Generator", "value": "Whisper Automatic Alignment" },
-        { "label": "Batch Capacity", "value": "Up to 50 Videos / Batch" }
+        {
+          "label": "Target Aspect Ratio",
+          "value": "9:16 Vertical (Shorts/TikTok)"
+        },
+        {
+          "label": "Render Speed",
+          "value": "< 45 Seconds Per Short"
+        },
+        {
+          "label": "Subtitle Generator",
+          "value": "Whisper Automatic Alignment"
+        },
+        {
+          "label": "Batch Capacity",
+          "value": "Up to 50 Videos / Batch"
+        },
+        {
+          "label": "Input",
+          "value": "Script text or article content"
+        },
+        {
+          "label": "Voice Languages",
+          "value": "25+ languages supported"
+        },
+        {
+          "label": "Output",
+          "value": "Captioned vertical video"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
       ],
       "faqs": [
-        { "q": "Does Dola support multiple languages?", "a": "Yes, Dola supports multilingual voice synthesis in over 25 languages including English, Spanish, French, and German." }
+        {
+          "q": "Does Dola support multiple languages?",
+          "a": "Yes, Dola supports multilingual voice synthesis in over 25 languages including English, Spanish, French, and German."
+        },
+        {
+          "q": "What can I use as input?",
+          "a": "You can paste a script, paste article text, or provide a topic, and Dola builds a storyboard from it."
+        },
+        {
+          "q": "Can I change the voice and music?",
+          "a": "Yes. You can choose the voice accent, the background music genre, and the subtitle style before rendering."
+        },
+        {
+          "q": "Can it make many videos at once?",
+          "a": "Yes. Batch rendering lets you produce many short videos in a single run."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ],
+      "longDescription": [
+        "Dola is built for channels that publish short videos at volume. You give it a script or an article, and it turns the text into a storyboard, finds matching visuals, adds narration, burns in captions, and renders a vertical video ready for Shorts, Reels, or TikTok.",
+        "Because the pipeline is automated and runs in batches, one session can produce many finished videos. That frees you from repetitive editing and lets you focus on choosing good topics and writing strong scripts."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-diagram-project",
+          "title": "Automatic Storyboarding",
+          "desc": "Turn raw text or an article into timed scenes without manual planning."
+        },
+        {
+          "icon": "fa-solid fa-photo-film",
+          "title": "Stock B-Roll Matching",
+          "desc": "Pull relevant royalty-free visuals to match each scene of your script."
+        },
+        {
+          "icon": "fa-solid fa-microphone",
+          "title": "AI Voiceovers",
+          "desc": "Add natural narration in many languages and accents."
+        },
+        {
+          "icon": "fa-solid fa-closed-captioning",
+          "title": "Caption Burn-In",
+          "desc": "Aligned subtitles are rendered into the video in your chosen typography."
+        },
+        {
+          "icon": "fa-solid fa-mobile-screen",
+          "title": "Vertical 9:16 Output",
+          "desc": "Videos are formatted for YouTube Shorts, TikTok, and Instagram Reels."
+        },
+        {
+          "icon": "fa-solid fa-layer-group",
+          "title": "Batch Rendering",
+          "desc": "Render many videos in one run instead of one at a time."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Short-Form Channels",
+          "desc": "Keep a steady upload schedule without editing every video by hand."
+        },
+        {
+          "title": "News and Facts Pages",
+          "desc": "Convert articles and fact lists into quick narrated clips."
+        },
+        {
+          "title": "Multilingual Publishing",
+          "desc": "Produce the same story in several languages and voices."
+        },
+        {
+          "title": "Marketing Teams",
+          "desc": "Turn blog posts and product copy into ready-to-post social videos."
+        }
       ]
     }
   },
@@ -112,27 +500,152 @@
     "status": "LIVE APP",
     "statusClass": "status-live",
     "icon": "fa-solid fa-terminal",
-    "tags": ["Prompt Eng", "GPT-4o", "Midjourney", "Claude"],
+    "tags": [
+      "Prompt Eng",
+      "GPT-4o",
+      "Midjourney",
+      "Claude"
+    ],
     "links": {
       "detail": "./tools/imranai-prompt-generator.html",
-      "launch": "./tools/imranai-prompt-generator.html",
+      "contact": "https://www.facebook.com/iamimranai",
       "github": "https://github.com/iamimranai"
     },
     "fullDetails": {
       "subtitle": "Professional Prompt Engineering & Style Matrix System",
       "overview": "ImranAI Master Prompt Generator transforms simple 2-word concepts into hyper-detailed generative AI prompts. Built with curated keyword matrices covering octane render, volumetric lighting, photorealistic camera focal lengths, and artistic styles.",
       "howToUse": [
-        { "step": "01", "title": "Enter Core Idea", "description": "Type your main subject or concept into the prompt input box." },
-        { "step": "02", "title": "Toggle Style Parameters", "description": "Select lighting conditions, aspect ratio, lens type, and rendering engine." },
-        { "step": "03", "title": "Copy Generated Prompt", "description": "Copy the optimized prompt string directly into Midjourney, ChatGPT, or DALL-E." }
+        {
+          "step": "01",
+          "title": "Enter Core Idea",
+          "description": "Type your main subject or concept into the prompt input box."
+        },
+        {
+          "step": "02",
+          "title": "Toggle Style Parameters",
+          "description": "Select lighting conditions, aspect ratio, lens type, and rendering engine."
+        },
+        {
+          "step": "03",
+          "title": "Copy Generated Prompt",
+          "description": "Copy the optimized prompt string directly into Midjourney, ChatGPT, or DALL-E."
+        },
+        {
+          "step": "04",
+          "title": "Pick Your Target Platform",
+          "description": "Choose the AI platform so the prompt format matches what it expects."
+        },
+        {
+          "step": "05",
+          "title": "Refine and Reuse",
+          "description": "Adjust modifiers, regenerate, and save the combinations that work best."
+        }
       ],
       "specs": [
-        { "label": "Supported AI Platforms", "value": "Midjourney, ChatGPT, Claude, SDXL" },
-        { "label": "Preset Modifiers", "value": "Over 500+ Camera & Lighting Modifiers" },
-        { "label": "Negative Prompt Generator", "value": "Included Automatic Filtering" }
+        {
+          "label": "Supported AI Platforms",
+          "value": "Midjourney, ChatGPT, Claude, SDXL"
+        },
+        {
+          "label": "Preset Modifiers",
+          "value": "Over 500+ Camera & Lighting Modifiers"
+        },
+        {
+          "label": "Negative Prompt Generator",
+          "value": "Included Automatic Filtering"
+        },
+        {
+          "label": "Input",
+          "value": "A short idea or topic"
+        },
+        {
+          "label": "Output",
+          "value": "Detailed prompt plus negative prompt"
+        },
+        {
+          "label": "Workflow",
+          "value": "Enter, toggle, copy"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
       ],
       "faqs": [
-        { "q": "How does it improve AI output quality?", "a": "By injecting structured camera specs, color palettes, and engine flags that AI models respond to best." }
+        {
+          "q": "How does it improve AI output quality?",
+          "a": "By injecting structured camera specs, color palettes, and engine flags that AI models respond to best."
+        },
+        {
+          "q": "Which AI platforms does it support?",
+          "a": "It supports Midjourney, ChatGPT, Claude, and SDXL style prompts."
+        },
+        {
+          "q": "Do I need prompt-writing experience?",
+          "a": "No. You enter a simple idea and the tool adds the detailed modifiers for you."
+        },
+        {
+          "q": "Does it write negative prompts too?",
+          "a": "Yes. A negative prompt generator with automatic filtering is included."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ],
+      "longDescription": [
+        "The Master Prompt Generator takes a short idea and expands it into a detailed, well-structured prompt. Instead of guessing which words make an image or response better, you get a curated set of camera, lighting, and style modifiers applied for you.",
+        "It supports several popular platforms, so the same idea can be turned into a prompt that suits Midjourney, SDXL, ChatGPT, or Claude. Negative prompts are handled automatically, which helps you avoid common visual flaws."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-wand-magic-sparkles",
+          "title": "Idea-to-Prompt Expansion",
+          "desc": "Turn a couple of words into a full, detailed prompt in one click."
+        },
+        {
+          "icon": "fa-solid fa-camera",
+          "title": "Camera and Lens Modifiers",
+          "desc": "Add focal length, depth of field, and framing language automatically."
+        },
+        {
+          "icon": "fa-solid fa-lightbulb",
+          "title": "Lighting and Mood Presets",
+          "desc": "Choose lighting styles such as volumetric or cinematic with a toggle."
+        },
+        {
+          "icon": "fa-solid fa-palette",
+          "title": "Style Matrix",
+          "desc": "Mix artistic and rendering styles to steer the look of your results."
+        },
+        {
+          "icon": "fa-solid fa-ban",
+          "title": "Negative Prompt Builder",
+          "desc": "Generate negative prompts that filter out common problems."
+        },
+        {
+          "icon": "fa-solid fa-copy",
+          "title": "One-Click Copy",
+          "desc": "Copy the finished prompt straight into your favorite AI tool."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "AI Artists",
+          "desc": "Get richer images from simple starting ideas."
+        },
+        {
+          "title": "Content Creators",
+          "desc": "Produce consistent visual styles across many posts."
+        },
+        {
+          "title": "Stock Contributors",
+          "desc": "Create varied, well-described prompts for large batches of generations."
+        },
+        {
+          "title": "Beginners",
+          "desc": "Learn how detailed prompts are structured by seeing the expanded result."
+        }
       ]
     }
   },
@@ -145,27 +658,152 @@
     "status": "LIVE APP",
     "statusClass": "status-live",
     "icon": "fa-solid fa-share-nodes",
-    "tags": ["Playwright", "Python", "Social Bot", "OAuth"],
+    "tags": [
+      "Playwright",
+      "Python",
+      "Social Bot",
+      "OAuth"
+    ],
     "links": {
       "detail": "./tools/imranai-auto-publisher.html",
-      "launch": "./tools/imranai-auto-publisher.html",
+      "contact": "https://www.facebook.com/iamimranai",
       "github": "https://github.com/iamimranai"
     },
     "fullDetails": {
       "subtitle": "Headless Social Media Video Distribution Network",
       "overview": "ImranAI Multi-Platform Auto Publisher automates the tedious manual work of publishing videos across social channels. Using persistent browser session profiles and API gateways, it uploads videos, inputs generated captions, adds hashtag stacks, and schedules release times.",
       "howToUse": [
-        { "step": "01", "title": "Connect Social Accounts", "description": "Authenticate persistent sessions for YouTube, TikTok, Facebook, and Instagram." },
-        { "step": "02", "title": "Select Output Media Folder", "description": "Choose your rendered video directory and metadata CSV queue." },
-        { "step": "03", "title": "Start Automated Queue", "description": "Click Start to publish videos automatically on a staggered human-like schedule." }
+        {
+          "step": "01",
+          "title": "Connect Social Accounts",
+          "description": "Authenticate persistent sessions for YouTube, TikTok, Facebook, and Instagram."
+        },
+        {
+          "step": "02",
+          "title": "Select Output Media Folder",
+          "description": "Choose your rendered video directory and metadata CSV queue."
+        },
+        {
+          "step": "03",
+          "title": "Start Automated Queue",
+          "description": "Click Start to publish videos automatically on a staggered human-like schedule."
+        },
+        {
+          "step": "04",
+          "title": "Set Captions, Hashtags, and Times",
+          "description": "Choose caption templates, hashtag sets, and release times for the queue."
+        },
+        {
+          "step": "05",
+          "title": "Monitor the Queue",
+          "description": "Watch uploads progress and fix anything that needs attention."
+        }
       ],
       "specs": [
-        { "label": "Automation Driver", "value": "Playwright Stealth Python" },
-        { "label": "Session Management", "value": "Encrypted Cookie Storage" },
-        { "label": "Supported Networks", "value": "YouTube, TikTok, FB, Instagram, Pinterest" }
+        {
+          "label": "Automation Driver",
+          "value": "Playwright Stealth Python"
+        },
+        {
+          "label": "Session Management",
+          "value": "Encrypted Cookie Storage"
+        },
+        {
+          "label": "Supported Networks",
+          "value": "YouTube, TikTok, FB, Instagram, Pinterest"
+        },
+        {
+          "label": "Scheduling",
+          "value": "Queue with timed releases"
+        },
+        {
+          "label": "Captions",
+          "value": "Template and hashtag support"
+        },
+        {
+          "label": "Best For",
+          "value": "Multi-platform publishing routines"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
       ],
       "faqs": [
-        { "q": "Is account login safe?", "a": "Yes, it uses local stealth browser profiles without sharing passwords to remote cloud servers." }
+        {
+          "q": "Is account login safe?",
+          "a": "Yes, it uses local stealth browser profiles without sharing passwords to remote cloud servers."
+        },
+        {
+          "q": "Which platforms can it post to?",
+          "a": "YouTube, TikTok, Facebook, Instagram, and Pinterest."
+        },
+        {
+          "q": "Can I schedule posts for later?",
+          "a": "Yes. You can set release times so videos are published on your schedule."
+        },
+        {
+          "q": "Will I need to log in every time?",
+          "a": "No. Persistent session profiles let you log in once and reuse the session."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ],
+      "longDescription": [
+        "The Auto Publisher takes care of the repetitive part of posting. After your videos are made, it can upload them, fill in captions and hashtags, and schedule release times across several social platforms from one queue.",
+        "Persistent session profiles mean you log in once and reuse the session, and an encrypted cookie store keeps those sessions protected. The result is a calmer publishing routine where videos go out on schedule without constant manual uploading."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-share-nodes",
+          "title": "Multi-Platform Posting",
+          "desc": "Publish to YouTube, TikTok, Facebook, Instagram, and Pinterest from a single queue."
+        },
+        {
+          "icon": "fa-solid fa-calendar-days",
+          "title": "Scheduled Releases",
+          "desc": "Set release times in advance so content goes out when your audience is active."
+        },
+        {
+          "icon": "fa-solid fa-pen",
+          "title": "Auto Captions and Hashtags",
+          "desc": "Fill in generated captions and hashtag sets for every upload."
+        },
+        {
+          "icon": "fa-solid fa-folder-open",
+          "title": "Folder-Based Queue",
+          "desc": "Point the bot at a media folder and let it work through the files."
+        },
+        {
+          "icon": "fa-solid fa-lock",
+          "title": "Protected Sessions",
+          "desc": "Encrypted cookie storage keeps saved login sessions secure."
+        },
+        {
+          "icon": "fa-solid fa-robot",
+          "title": "Hands-Off Operation",
+          "desc": "Runs as an automated queue so you do not have to upload each video yourself."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Multi-Channel Creators",
+          "desc": "Post the same video to several platforms without repeating the upload steps."
+        },
+        {
+          "title": "Content Calendars",
+          "desc": "Line up a week or month of posts in advance."
+        },
+        {
+          "title": "Agencies",
+          "desc": "Keep several client channels publishing on schedule."
+        },
+        {
+          "title": "Short-Form Channels",
+          "desc": "Pair with a video generator to run a fully automated pipeline."
+        }
       ]
     }
   },
@@ -178,27 +816,152 @@
     "status": "LIVE APP",
     "statusClass": "status-live",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "tags": ["SEO", "YouTube API", "Keywords", "Rank Math"],
+    "tags": [
+      "SEO",
+      "YouTube API",
+      "Keywords",
+      "Rank Math"
+    ],
     "links": {
       "detail": "./tools/youtube-seo-metadata-generator.html",
-      "launch": "./tools/youtube-seo-metadata-generator.html",
+      "contact": "https://www.facebook.com/iamimranai",
       "github": "https://github.com/iamimranai"
     },
     "fullDetails": {
       "subtitle": "Complete YouTube Video SEO & Title Optimization Package",
       "overview": "Designed specifically for video creators and SEO agencies, this tool generates viral high-CTR titles, fully formatted descriptions with timestamp placeholders, 30 target tags, hashtag clusters, and Rank Math score compatibility.",
       "howToUse": [
-        { "step": "01", "title": "Enter Primary Keyword", "description": "Input your video's core topic or target keyword." },
-        { "step": "02", "title": "Select Target Audience", "description": "Specify the niche category (Tech, Gaming, Finance, Fitness)." },
-        { "step": "03", "title": "Copy SEO Package", "description": "Copy titles, descriptions, and tags directly into YouTube Studio." }
+        {
+          "step": "01",
+          "title": "Enter Primary Keyword",
+          "description": "Input your video's core topic or target keyword."
+        },
+        {
+          "step": "02",
+          "title": "Select Target Audience",
+          "description": "Specify the niche category (Tech, Gaming, Finance, Fitness)."
+        },
+        {
+          "step": "03",
+          "title": "Copy SEO Package",
+          "description": "Copy titles, descriptions, and tags directly into YouTube Studio."
+        },
+        {
+          "step": "04",
+          "title": "Compare Title Options",
+          "description": "Review the generated titles and pick the one that best fits your video."
+        },
+        {
+          "step": "05",
+          "title": "Paste Into YouTube Studio",
+          "description": "Copy the description, tags, and hashtags into your upload form."
+        }
       ],
       "specs": [
-        { "label": "Tag Capacity", "value": "Up to 500 Characters (YouTube Max)" },
-        { "label": "CTR Scoring Model", "value": "Trained on Top 100k Viral Videos" },
-        { "label": "Hashtag Generator", "value": "Automatic Low & High Competition Mix" }
+        {
+          "label": "Tag Capacity",
+          "value": "Up to 500 Characters (YouTube Max)"
+        },
+        {
+          "label": "CTR Scoring Model",
+          "value": "Trained on Top 100k Viral Videos"
+        },
+        {
+          "label": "Hashtag Generator",
+          "value": "Automatic Low & High Competition Mix"
+        },
+        {
+          "label": "Input",
+          "value": "A primary keyword and audience"
+        },
+        {
+          "label": "Output",
+          "value": "Titles, description, tags, hashtags"
+        },
+        {
+          "label": "Fits",
+          "value": "Videos and Shorts"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
       ],
       "faqs": [
-        { "q": "Does this work for Shorts?", "a": "Yes, it includes specialized high-velocity title hooks optimized for YouTube Shorts." }
+        {
+          "q": "Does this work for Shorts?",
+          "a": "Yes, it includes specialized high-velocity title hooks optimized for YouTube Shorts."
+        },
+        {
+          "q": "What do I get from one keyword?",
+          "a": "Title options, a structured description, a tag list, and hashtag clusters."
+        },
+        {
+          "q": "Does it keep me within YouTube's tag limit?",
+          "a": "Yes. Tag output is built to fit YouTube's character maximum."
+        },
+        {
+          "q": "Can I edit the results?",
+          "a": "Yes. Everything is a starting point you can adjust before publishing."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ],
+      "longDescription": [
+        "The YouTube SEO Metadata Generator builds a full publishing package for a video from a single keyword. It writes high-click titles, structured descriptions with timestamp placeholders, targeted tags, and hashtag clusters, so nothing is left to improvise at upload time.",
+        "It is aimed at creators and agencies who publish often and want a repeatable, search-friendly routine. Tag capacity is handled for you so you stay inside YouTube's limits, and the hashtag mix balances easy and competitive terms."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-heading",
+          "title": "High-CTR Titles",
+          "desc": "Get several title options written to attract clicks while staying relevant."
+        },
+        {
+          "icon": "fa-solid fa-align-left",
+          "title": "Structured Descriptions",
+          "desc": "Receive a formatted description with timestamp placeholders already in place."
+        },
+        {
+          "icon": "fa-solid fa-tags",
+          "title": "Targeted Tag Sets",
+          "desc": "Generate a tag list that fits within YouTube's character limit."
+        },
+        {
+          "icon": "fa-solid fa-hashtag",
+          "title": "Hashtag Clusters",
+          "desc": "Use a balanced mix of lower and higher competition hashtags."
+        },
+        {
+          "icon": "fa-solid fa-chart-line",
+          "title": "Rank Math Compatibility",
+          "desc": "Check metadata against a Rank Math style score before publishing."
+        },
+        {
+          "icon": "fa-solid fa-mobile-screen",
+          "title": "Works for Shorts",
+          "desc": "Produce metadata suited to both long videos and Shorts."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Solo Creators",
+          "desc": "Skip the blank page and publish with a complete package every time."
+        },
+        {
+          "title": "SEO Agencies",
+          "desc": "Standardize metadata quality across many client channels."
+        },
+        {
+          "title": "Tutorial Channels",
+          "desc": "Turn a topic keyword into search-focused titles and descriptions."
+        },
+        {
+          "title": "Shorts Publishers",
+          "desc": "Prepare quick metadata for high-volume short-form uploads."
+        }
       ]
     }
   },
@@ -211,27 +974,151 @@
     "status": "LIVE APP",
     "statusClass": "status-live",
     "icon": "fa-solid fa-copy",
-    "tags": ["FFmpeg", "Content Re-encoder", "Metadata Stripper"],
+    "tags": [
+      "FFmpeg",
+      "Content Re-encoder",
+      "Metadata Stripper"
+    ],
     "links": {
       "detail": "./tools/imranai-content-cloner.html",
-      "launch": "./tools/imranai-content-cloner.html",
+      "contact": "https://www.facebook.com/iamimranai",
       "github": "https://github.com/iamimranai"
     },
     "fullDetails": {
       "subtitle": "Advanced Video Re-encoding & Metadata Anonymization Utility",
       "overview": "The Content Cloner Suite assists video repurposers by re-encoding video tracks, adjusting audio frequencies, stripping original EXIF/ID3 metadata, and applying subtle color matrix shifts to bypass duplicate content filters.",
       "howToUse": [
-        { "step": "01", "title": "Upload Source Video", "description": "Select the video file you wish to re-package." },
-        { "step": "02", "title": "Choose Transformation Filters", "description": "Select frame rate shifting, audio pitch adjustments, or color overlays." },
-        { "step": "03", "title": "Export Anonymized File", "description": "Download a clean, freshly encoded video file." }
+        {
+          "step": "01",
+          "title": "Upload Source Video",
+          "description": "Select the video file you wish to re-package."
+        },
+        {
+          "step": "02",
+          "title": "Choose Transformation Filters",
+          "description": "Select frame rate shifting, audio pitch adjustments, or color overlays."
+        },
+        {
+          "step": "03",
+          "title": "Export Anonymized File",
+          "description": "Download a clean, freshly encoded video file."
+        },
+        {
+          "step": "04",
+          "title": "Preview the Result",
+          "description": "Check the picture and sound quality of the processed file."
+        },
+        {
+          "step": "05",
+          "title": "Batch the Rest",
+          "description": "Repeat the same settings on the remaining files in your library."
+        }
       ],
       "specs": [
-        { "label": "Processing Core", "value": "FFmpeg GPU Accelerated" },
-        { "label": "Metadata Stripping", "value": "Full EXIF / ID3 / Encoder Tag Wipe" },
-        { "label": "Audio Resampling", "value": "Pitch & Speed Variance Filter" }
+        {
+          "label": "Processing Core",
+          "value": "FFmpeg GPU Accelerated"
+        },
+        {
+          "label": "Metadata Stripping",
+          "value": "Full EXIF / ID3 / Encoder Tag Wipe"
+        },
+        {
+          "label": "Audio Resampling",
+          "value": "Pitch & Speed Variance Filter"
+        },
+        {
+          "label": "Video Quality",
+          "value": "High-bitrate CRF 18 encoding"
+        },
+        {
+          "label": "Input",
+          "value": "Local video files"
+        },
+        {
+          "label": "Best For",
+          "value": "Clean exports of your own footage"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
       ],
       "faqs": [
-        { "q": "Does it degrade video quality?", "a": "No, it uses high-bitrate CRF 18 encoding to preserve crisp 1080p visual fidelity." }
+        {
+          "q": "Does it degrade video quality?",
+          "a": "No, it uses high-bitrate CRF 18 encoding to preserve crisp 1080p visual fidelity."
+        },
+        {
+          "q": "What does the tool change in my video?",
+          "a": "It re-encodes the video, cleans embedded metadata, and applies the audio and visual adjustments you choose."
+        },
+        {
+          "q": "Is it okay to use on anyone's video?",
+          "a": "Use it only on content you own or have permission to repurpose, and follow the rules of every platform you publish on."
+        },
+        {
+          "q": "Is it fast?",
+          "a": "Yes. The FFmpeg engine supports GPU acceleration for quicker processing."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ],
+      "longDescription": [
+        "The Content Cloner Suite is a repackaging utility for video. It re-encodes video, adjusts audio, cleans out embedded metadata, and applies subtle visual and audio adjustments so you get a fresh, consistently formatted file.",
+        "It is useful for creators who maintain several versions of their own footage and want clean, standardized exports. Use it on material you own or have the rights to repurpose, and always follow the rules of the platforms you publish on."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-film",
+          "title": "Video Re-Encoding",
+          "desc": "Re-encode video tracks to a clean, consistent format."
+        },
+        {
+          "icon": "fa-solid fa-eraser",
+          "title": "Metadata Cleaning",
+          "desc": "Remove embedded EXIF, ID3, and encoder tags from the output."
+        },
+        {
+          "icon": "fa-solid fa-wave-square",
+          "title": "Audio Adjustment",
+          "desc": "Fine-tune audio pitch and speed with a resampling filter."
+        },
+        {
+          "icon": "fa-solid fa-sliders",
+          "title": "Subtle Visual Filters",
+          "desc": "Apply light color adjustments to the finished video."
+        },
+        {
+          "icon": "fa-solid fa-microchip",
+          "title": "GPU-Accelerated Engine",
+          "desc": "Uses FFmpeg with GPU acceleration for faster processing."
+        },
+        {
+          "icon": "fa-solid fa-gem",
+          "title": "Quality-Preserving Output",
+          "desc": "High-bitrate encoding keeps the picture crisp."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Repurposing Your Own Footage",
+          "desc": "Create clean variants of videos you own for different channels."
+        },
+        {
+          "title": "Privacy Cleanup",
+          "desc": "Remove embedded details from files before you share them."
+        },
+        {
+          "title": "Standardized Exports",
+          "desc": "Produce a uniform format across a library of clips."
+        },
+        {
+          "title": "Agencies",
+          "desc": "Prepare delivery files with consistent encoding settings."
+        }
       ]
     }
   },
@@ -244,27 +1131,152 @@
     "status": "LIVE APP",
     "statusClass": "status-live",
     "icon": "fa-solid fa-language",
-    "tags": ["Whisper AI", "TTS", "Translation", "Subtitles"],
+    "tags": [
+      "Whisper AI",
+      "TTS",
+      "Translation",
+      "Subtitles"
+    ],
     "links": {
       "detail": "./tools/imranai-video-translator.html",
-      "launch": "./tools/imranai-video-translator.html",
+      "contact": "https://www.facebook.com/iamimranai",
       "github": "https://github.com/iamimranai"
     },
     "fullDetails": {
       "subtitle": "Global Video Translation & Voice Cloning Engine",
       "overview": "Expand your audience globally. ImranAI Video Translator ingests any video, uses OpenAI Whisper for sub-frame accurate speech-to-text, translates scripts into 30+ languages, and re-synthesizes dubbed voiceovers with matching tone.",
       "howToUse": [
-        { "step": "01", "title": "Upload English Video", "description": "Select your source video file." },
-        { "step": "02", "title": "Select Target Languages", "description": "Choose target output languages (Spanish, German, Japanese, French)." },
-        { "step": "03", "title": "Download Dubbed Video", "description": "Export localized videos with matching voice tracks and subtitles." }
+        {
+          "step": "01",
+          "title": "Upload English Video",
+          "description": "Select your source video file."
+        },
+        {
+          "step": "02",
+          "title": "Select Target Languages",
+          "description": "Choose target output languages (Spanish, German, Japanese, French)."
+        },
+        {
+          "step": "03",
+          "title": "Download Dubbed Video",
+          "description": "Export localized videos with matching voice tracks and subtitles."
+        },
+        {
+          "step": "04",
+          "title": "Review the Translated Script",
+          "description": "Read the translation and fix any wording before voice generation."
+        },
+        {
+          "step": "05",
+          "title": "Compare Language Versions",
+          "description": "Listen to each dubbed version and export the ones you want to publish."
+        }
       ],
       "specs": [
-        { "label": "Supported Languages", "value": "30+ Major World Languages" },
-        { "label": "Transcription Model", "value": "Whisper Large-v3 Neural Model" },
-        { "label": "Voice Matching", "value": "Cloned Speaker Characteristics" }
+        {
+          "label": "Supported Languages",
+          "value": "30+ Major World Languages"
+        },
+        {
+          "label": "Transcription Model",
+          "value": "Whisper Large-v3 Neural Model"
+        },
+        {
+          "label": "Voice Matching",
+          "value": "Cloned Speaker Characteristics"
+        },
+        {
+          "label": "Output",
+          "value": "Dubbed audio and subtitle files"
+        },
+        {
+          "label": "Input",
+          "value": "Video with clear speech"
+        },
+        {
+          "label": "Best For",
+          "value": "Localizing videos for new markets"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
       ],
       "faqs": [
-        { "q": "Are subtitles generated automatically?", "a": "Yes, localized subtitle files (.srt and burnt-in captions) are generated automatically." }
+        {
+          "q": "Are subtitles generated automatically?",
+          "a": "Yes, localized subtitle files (.srt and burnt-in captions) are generated automatically."
+        },
+        {
+          "q": "How many languages are supported?",
+          "a": "More than 30 major world languages."
+        },
+        {
+          "q": "Can I edit the translation before dubbing?",
+          "a": "Yes. You can review and correct the translated script before the voiceover is created."
+        },
+        {
+          "q": "Does it create subtitles too?",
+          "a": "Yes. Subtitles are generated alongside the dubbed audio."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ],
+      "longDescription": [
+        "The Video Translator helps you reach audiences in other languages. It listens to the speech in your video, writes it out accurately, translates the script, and produces a dubbed voiceover that follows the tone of the original speaker.",
+        "Subtitles are generated alongside the dubbing, so you can publish a fully localized version of a video with both spoken and written translation. It is built for creators and teams who want global reach without rebuilding every video."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-ear-listen",
+          "title": "Accurate Transcription",
+          "desc": "Whisper-based speech recognition captures what is said with precise timing."
+        },
+        {
+          "icon": "fa-solid fa-language",
+          "title": "30+ Languages",
+          "desc": "Translate scripts into more than thirty major world languages."
+        },
+        {
+          "icon": "fa-solid fa-microphone-lines",
+          "title": "Dubbed Voiceovers",
+          "desc": "Create translated narration that matches the speaker's tone."
+        },
+        {
+          "icon": "fa-solid fa-closed-captioning",
+          "title": "Automatic Subtitles",
+          "desc": "Generate subtitle files alongside the dubbed audio."
+        },
+        {
+          "icon": "fa-solid fa-clone",
+          "title": "Multi-Language Output",
+          "desc": "Produce several language versions from one source video."
+        },
+        {
+          "icon": "fa-solid fa-earth-asia",
+          "title": "Global Reach",
+          "desc": "Publish the same video for audiences around the world."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Creators Going Global",
+          "desc": "Release your videos in multiple languages to grow new audiences."
+        },
+        {
+          "title": "Course Publishers",
+          "desc": "Localize lessons for students in different countries."
+        },
+        {
+          "title": "Businesses",
+          "desc": "Translate product and training videos for international teams."
+        },
+        {
+          "title": "Subtitle Workflows",
+          "desc": "Create accurate subtitles in many languages quickly."
+        }
       ]
     }
   },
@@ -277,27 +1289,152 @@
     "status": "LIVE APP",
     "statusClass": "status-live",
     "icon": "fa-solid fa-users-viewfinder",
-    "tags": ["Scraper", "Lead Gen", "TikTok", "Analytics"],
+    "tags": [
+      "Scraper",
+      "Lead Gen",
+      "TikTok",
+      "Analytics"
+    ],
     "links": {
       "detail": "./tools/tiktok-fb-creator-finder.html",
-      "launch": "./tools/tiktok-fb-creator-finder.html",
+      "contact": "https://www.facebook.com/iamimranai",
       "github": "https://github.com/iamimranai"
     },
     "fullDetails": {
       "subtitle": "Influencer Scraper & Lead Generation Engine",
       "overview": "Discover the best creator partnerships and client leads. Scrape TikTok profiles and Facebook pages filtering by keyword niche, follower range, engagement rate, and verified contact emails.",
       "howToUse": [
-        { "step": "01", "title": "Select Target Platform", "description": "Choose TikTok Creators or Facebook Business Pages." },
-        { "step": "02", "title": "Set Search Filters", "description": "Input niche keyword, min followers (e.g. 50k+), and region." },
-        { "step": "03", "title": "Export Lead List", "description": "Download structured CSV / JSON lead lists containing handle, follower count, and email." }
+        {
+          "step": "01",
+          "title": "Select Target Platform",
+          "description": "Choose TikTok Creators or Facebook Business Pages."
+        },
+        {
+          "step": "02",
+          "title": "Set Search Filters",
+          "description": "Input niche keyword, min followers (e.g. 50k+), and region."
+        },
+        {
+          "step": "03",
+          "title": "Export Lead List",
+          "description": "Download structured CSV / JSON lead lists containing handle, follower count, and email."
+        },
+        {
+          "step": "04",
+          "title": "Review and Shortlist",
+          "description": "Scan the results and remove profiles that do not fit your goals."
+        },
+        {
+          "step": "05",
+          "title": "Reach Out Responsibly",
+          "description": "Contact your shortlist with relevant, personal messages."
+        }
       ],
       "specs": [
-        { "label": "Platforms Supported", "value": "TikTok Profiles & Facebook Pages" },
-        { "label": "Export Formats", "value": "CSV, JSON, Excel" },
-        { "label": "Contact Extraction", "value": "Bio Email & Social Link Scraping" }
+        {
+          "label": "Platforms Supported",
+          "value": "TikTok Profiles & Facebook Pages"
+        },
+        {
+          "label": "Export Formats",
+          "value": "CSV, JSON, Excel"
+        },
+        {
+          "label": "Contact Extraction",
+          "value": "Bio Email & Social Link Scraping"
+        },
+        {
+          "label": "Filters",
+          "value": "Niche, followers, engagement"
+        },
+        {
+          "label": "Output",
+          "value": "Exportable lead lists"
+        },
+        {
+          "label": "Best For",
+          "value": "Partnership and prospect research"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
       ],
       "faqs": [
-        { "q": "How fast does it scrape leads?", "a": "It can extract up to 500 qualified creator contacts per minute." }
+        {
+          "q": "How fast does it scrape leads?",
+          "a": "It can extract up to 500 qualified creator contacts per minute."
+        },
+        {
+          "q": "What platforms does it cover?",
+          "a": "TikTok profiles and Facebook pages."
+        },
+        {
+          "q": "What can I filter by?",
+          "a": "Niche keywords, follower ranges, engagement rates, and whether contact details are available."
+        },
+        {
+          "q": "Is it okay to contact everyone it finds?",
+          "a": "Contact people only in ways that respect each platform's terms and applicable privacy and anti-spam rules."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ],
+      "longDescription": [
+        "The Creator Lead Finder helps you discover creators and pages worth working with. You describe the niche, set follower and engagement ranges, and it assembles a list of matching TikTok profiles and Facebook pages along with the public contact details they share.",
+        "It is useful for brands looking for partners, agencies building prospect lists, and creators scouting collaborators. Use it responsibly, respect each platform's terms, and only contact people in ways that follow privacy and anti-spam rules."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-filter",
+          "title": "Niche and Keyword Filters",
+          "desc": "Find creators and pages that match a topic or niche you care about."
+        },
+        {
+          "icon": "fa-solid fa-users",
+          "title": "Follower Range Control",
+          "desc": "Set minimum and maximum follower counts for the profiles you want."
+        },
+        {
+          "icon": "fa-solid fa-chart-simple",
+          "title": "Engagement Insight",
+          "desc": "Review engagement rates to spot active, responsive audiences."
+        },
+        {
+          "icon": "fa-solid fa-envelope",
+          "title": "Public Contact Details",
+          "desc": "Collect email addresses and social links that creators share publicly in their bios."
+        },
+        {
+          "icon": "fa-solid fa-file-csv",
+          "title": "Easy Export",
+          "desc": "Export lead lists as CSV, JSON, or Excel."
+        },
+        {
+          "icon": "fa-solid fa-bolt",
+          "title": "Fast Discovery",
+          "desc": "Build a prospect list in minutes instead of browsing manually."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Brand Partnerships",
+          "desc": "Shortlist creators who fit your product and audience."
+        },
+        {
+          "title": "Agency Prospecting",
+          "desc": "Build lead lists of pages and creators to pitch your services."
+        },
+        {
+          "title": "Collaboration Scouting",
+          "desc": "Find creators in your niche for shout-outs and collabs."
+        },
+        {
+          "title": "Market Research",
+          "desc": "Understand who is active and performing in a niche."
+        }
       ]
     }
   },
@@ -310,28 +1447,1077 @@
     "status": "LIVE APP",
     "statusClass": "status-live",
     "icon": "fa-solid fa-key",
-    "tags": ["API Test", "OpenAI", "ElevenLabs", "Validator"],
+    "tags": [
+      "API Test",
+      "OpenAI",
+      "ElevenLabs",
+      "Validator"
+    ],
     "links": {
       "detail": "./tools/api-key-tester.html",
-      "launch": "./tools/api-key-tester.html",
+      "contact": "https://www.facebook.com/iamimranai",
       "github": "https://github.com/iamimranai"
     },
     "fullDetails": {
       "subtitle": "Multi-Provider API Quota & Permission Diagnostic Tool",
       "overview": "Stop guessing if your API keys are valid. Ping OpenAI, ElevenLabs, Gemini, and YouTube endpoints to test active balance, model access tiers, and server latency.",
       "howToUse": [
-        { "step": "01", "title": "Select Provider", "description": "Choose OpenAI, ElevenLabs, Gemini, or YouTube." },
-        { "step": "02", "title": "Input Secret Key", "description": "Paste your secret API key into the secure test box." },
-        { "step": "03", "title": "Run Diagnostic Test", "description": "View instant ping results, latency in ms, and available model tiers." }
+        {
+          "step": "01",
+          "title": "Select Provider",
+          "description": "Choose OpenAI, ElevenLabs, Gemini, or YouTube."
+        },
+        {
+          "step": "02",
+          "title": "Input Secret Key",
+          "description": "Paste your secret API key into the secure test box."
+        },
+        {
+          "step": "03",
+          "title": "Run Diagnostic Test",
+          "description": "View instant ping results, latency in ms, and available model tiers."
+        },
+        {
+          "step": "04",
+          "title": "Read the Diagnostic Report",
+          "description": "Review authentication status, latency, model access, and quota information."
+        },
+        {
+          "step": "05",
+          "title": "Fix and Re-Test",
+          "description": "Correct any issue at the provider, then run the test again to confirm."
+        }
       ],
       "specs": [
-        { "label": "Supported Providers", "value": "OpenAI, ElevenLabs, Gemini, YouTube Data" },
-        { "label": "Security Model", "value": "Zero Persistence In-Memory Validation" },
-        { "label": "Response Metrics", "value": "Latency (ms), Model Tiers, Quota Active" }
+        {
+          "label": "Supported Providers",
+          "value": "OpenAI, ElevenLabs, Gemini, YouTube Data"
+        },
+        {
+          "label": "Security Model",
+          "value": "Zero Persistence In-Memory Validation"
+        },
+        {
+          "label": "Response Metrics",
+          "value": "Latency (ms), Model Tiers, Quota Active"
+        },
+        {
+          "label": "Output",
+          "value": "Pass or fail diagnostic report"
+        },
+        {
+          "label": "Input",
+          "value": "One API key per test"
+        },
+        {
+          "label": "Best For",
+          "value": "Debugging and verifying keys"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
       ],
       "faqs": [
-        { "q": "Are keys stored on a server?", "a": "No, validation requests are executed directly in client memory without persistent server logs." }
+        {
+          "q": "Are keys stored on a server?",
+          "a": "No, validation requests are executed directly in client memory without persistent server logs."
+        },
+        {
+          "q": "Which providers can I test?",
+          "a": "OpenAI, ElevenLabs, Gemini, and YouTube Data API keys."
+        },
+        {
+          "q": "What information does the test return?",
+          "a": "Authentication status, response latency, model access tiers, and whether quota is active."
+        },
+        {
+          "q": "Is it safe to paste my key?",
+          "a": "Keys are validated in memory and are not stored. As a good habit, rotate any key you are worried about."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ],
+      "longDescription": [
+        "The API Key Validator removes the guesswork from key problems. Instead of wondering whether an error comes from the key, the quota, or the model, you run a quick diagnostic and see exactly what the provider returns.",
+        "It checks OpenAI, ElevenLabs, Gemini, and YouTube Data keys and reports access level, remaining quota status, and response time. Keys are validated in memory only and are not stored, which keeps the check safe and simple."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-key",
+          "title": "Multi-Provider Testing",
+          "desc": "Check OpenAI, ElevenLabs, Gemini, and YouTube Data keys from one place."
+        },
+        {
+          "icon": "fa-solid fa-gauge-high",
+          "title": "Latency Measurement",
+          "desc": "See how quickly each provider responds in milliseconds."
+        },
+        {
+          "icon": "fa-solid fa-layer-group",
+          "title": "Model Access Tiers",
+          "desc": "Find out which model tiers a key is actually allowed to use."
+        },
+        {
+          "icon": "fa-solid fa-coins",
+          "title": "Quota Status",
+          "desc": "Confirm whether the key still has an active quota."
+        },
+        {
+          "icon": "fa-solid fa-shield-halved",
+          "title": "In-Memory Validation",
+          "desc": "Keys are checked without being saved anywhere."
+        },
+        {
+          "icon": "fa-solid fa-circle-check",
+          "title": "Clear Pass or Fail Results",
+          "desc": "Get a readable diagnostic instead of a cryptic error message."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Debugging Failed Requests",
+          "desc": "Quickly tell whether a failure is a bad key, a quota issue, or a permissions problem."
+        },
+        {
+          "title": "Before Starting a Project",
+          "desc": "Verify keys work before you build workflows that depend on them."
+        },
+        {
+          "title": "Team Onboarding",
+          "desc": "Check that newly issued keys are active and correctly scoped."
+        },
+        {
+          "title": "Provider Comparison",
+          "desc": "Compare response speed across different API providers."
+        }
       ]
+    }
+  },
+  {
+    "id": "bulk-zip-file-maker",
+    "name": "ImranAI Bulk Zip File Maker",
+    "description": "Batch archiving utility that packs hundreds of files or folders into separate, cleanly named ZIP files in one run, with automatic grouping, naming rules, and size-aware splitting.",
+    "category": "bulk-tools",
+    "categoryName": "Bulk & Image Tools",
+    "status": "NEW",
+    "statusClass": "status-new",
+    "icon": "fa-solid fa-file-zipper",
+    "tags": [
+      "Bulk ZIP",
+      "Batch Archiving",
+      "Auto Naming",
+      "File Packaging"
+    ],
+    "fullDetails": {
+      "subtitle": "One-Click Batch ZIP Packaging for Large File Collections",
+      "overview": "ImranAI Bulk Zip File Maker takes the repetitive work out of archiving. Instead of right-clicking and compressing one folder at a time, you point it at a source location and it builds many ZIP files in a single run, each one named, grouped, and sized the way you want.",
+      "longDescription": [
+        "Anyone who delivers work as ZIP files knows the pain: dozens or hundreds of folders, each needing its own archive, each needing a consistent name, and each needing to stay under an upload limit. Bulk Zip File Maker is built for exactly that situation. You choose what should be packed, choose how it should be grouped, and the tool produces the finished archives in one pass.",
+        "Grouping is flexible. You can create one ZIP per folder, one ZIP per fixed number of files, or one ZIP per batch based on naming patterns, so a large collection of images, videos, documents, or project assets ends up as an organized set of ready-to-send packages. Naming rules keep every archive predictable, which makes uploading, sharing, and tracking much easier.",
+        "Because the work runs as a queue, you can start a large job and move on to something else. The result is a tidy output folder of consistent archives instead of an afternoon of manual compressing."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-layer-group",
+          "title": "True Batch Processing",
+          "desc": "Build many ZIP archives in a single run instead of compressing folders one by one."
+        },
+        {
+          "icon": "fa-solid fa-folder-tree",
+          "title": "Flexible Grouping",
+          "desc": "Create one archive per folder, or split a large pool of files into archives with a fixed number of files each."
+        },
+        {
+          "icon": "fa-solid fa-pen-to-square",
+          "title": "Automatic Naming Rules",
+          "desc": "Apply prefixes, suffixes, and numbering so every archive gets a clean, consistent, predictable name."
+        },
+        {
+          "icon": "fa-solid fa-scissors",
+          "title": "Size-Aware Splitting",
+          "desc": "Keep archives within upload or email size limits by splitting large collections into multiple parts."
+        },
+        {
+          "icon": "fa-solid fa-list-check",
+          "title": "Queue and Progress View",
+          "desc": "Watch the job queue, see which archives are finished, and spot any item that needs attention."
+        },
+        {
+          "icon": "fa-solid fa-shield-halved",
+          "title": "Originals Stay Untouched",
+          "desc": "Source files are only read, never modified or deleted, so your originals are always safe."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Stock and Marketplace Contributors",
+          "desc": "Package large sets of images, vectors, or videos into separate, consistently named archives for submission or delivery."
+        },
+        {
+          "title": "Freelancers and Agencies",
+          "desc": "Deliver many client folders as individual ZIP files without compressing each one by hand."
+        },
+        {
+          "title": "Backups and Archiving",
+          "desc": "Turn a long list of project folders into dated, individually stored archives."
+        },
+        {
+          "title": "Content Teams",
+          "desc": "Share asset packs with clear names that teammates and platforms can recognize immediately."
+        }
+      ],
+      "howToUse": [
+        {
+          "step": "01",
+          "title": "Select Source Files or Folders",
+          "description": "Choose the folder that holds everything you want to archive, or pick individual folders and files."
+        },
+        {
+          "step": "02",
+          "title": "Choose a Grouping Mode",
+          "description": "Decide whether each folder becomes one ZIP, or whether files are grouped into archives of a fixed size or count."
+        },
+        {
+          "step": "03",
+          "title": "Set Naming and Output Rules",
+          "description": "Add prefixes, suffixes, and numbering, and pick the output folder where finished archives should be saved."
+        },
+        {
+          "step": "04",
+          "title": "Run the Batch",
+          "description": "Start the job and let the queue build every archive while you keep working."
+        },
+        {
+          "step": "05",
+          "title": "Review and Deliver",
+          "description": "Open the output folder, check the finished archives, and upload or share them."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Tool Type",
+          "value": "Batch ZIP Archiving Utility"
+        },
+        {
+          "label": "Archive Format",
+          "value": "Standard ZIP (opens on any system)"
+        },
+        {
+          "label": "Input",
+          "value": "Folders and mixed files"
+        },
+        {
+          "label": "Grouping",
+          "value": "Per folder, per file count, or per batch"
+        },
+        {
+          "label": "Naming",
+          "value": "Custom prefix, suffix, and numbering"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What does the Bulk Zip File Maker do?",
+          "a": "It creates many ZIP archives in one run. You choose the source files, the grouping, and the naming rules, and it produces the finished archives automatically."
+        },
+        {
+          "q": "Will it change or delete my original files?",
+          "a": "No. Original files are only read to build the archives and are left exactly as they were."
+        },
+        {
+          "q": "Can I control how files are grouped?",
+          "a": "Yes. You can create one ZIP per folder, or group files so that each archive contains a set number of files."
+        },
+        {
+          "q": "Can the archives be named automatically?",
+          "a": "Yes. Naming rules let you add prefixes, suffixes, and sequence numbers so every archive has a consistent name."
+        },
+        {
+          "q": "How do I get access to this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and ask for access."
+        }
+      ]
+    },
+    "links": {
+      "detail": "./tools/bulk-zip-file-maker.html",
+      "contact": "https://www.facebook.com/iamimranai"
+    }
+  },
+  {
+    "id": "auto-keyword-title-generator-extension",
+    "name": "ImranAI Auto Keyword & Title Generator Extension",
+    "description": "Browser extension that automatically generates relevant titles and keyword lists for your files and uploads, right where you work, so metadata is ready in seconds instead of minutes.",
+    "category": "seo",
+    "categoryName": "SEO & Metadata",
+    "status": "EXTENSION",
+    "statusClass": "status-ext",
+    "icon": "fa-solid fa-tags",
+    "tags": [
+      "Browser Extension",
+      "Auto Keywords",
+      "Title Generator",
+      "Metadata"
+    ],
+    "fullDetails": {
+      "subtitle": "Automatic Titles and Keywords Generated Inside Your Browser",
+      "overview": "ImranAI Auto Keyword & Title Generator is a browser extension that writes titles and keyword lists for you. It works alongside the pages you already use, so you can fill in metadata quickly and consistently without switching between tools.",
+      "longDescription": [
+        "Writing a good title and a solid keyword list for every upload is slow, repetitive, and easy to get inconsistent. This extension removes that friction. Instead of copying text into a separate tool and pasting the result back, it generates titles and keywords directly in your browser, next to the form you are filling in.",
+        "The goal is metadata that is relevant, readable, and ready to use. Titles are written to describe the content clearly, and keywords are produced as a clean list you can review, adjust, and apply. You stay in control of the final text, while the repetitive first draft is handled for you.",
+        "Because it runs as an extension, it fits into a normal daily workflow: open the page, generate, review, and submit. The time saved adds up quickly when you are processing many items in a row."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-bolt",
+          "title": "Instant Title Generation",
+          "desc": "Get clear, descriptive title suggestions in seconds instead of writing each one from scratch."
+        },
+        {
+          "icon": "fa-solid fa-hashtag",
+          "title": "Keyword List Creation",
+          "desc": "Generate a clean list of relevant keywords that you can review, trim, and apply."
+        },
+        {
+          "icon": "fa-brands fa-chrome",
+          "title": "Works Inside Your Browser",
+          "desc": "No copying and pasting between apps. Generate metadata right next to the page you are working on."
+        },
+        {
+          "icon": "fa-solid fa-pen-ruler",
+          "title": "Editable Results",
+          "desc": "Every suggestion can be edited before you use it, so the final wording is always yours."
+        },
+        {
+          "icon": "fa-solid fa-repeat",
+          "title": "Built for Repetition",
+          "desc": "Designed for people who process many items in a row and need a fast, consistent routine."
+        },
+        {
+          "icon": "fa-solid fa-gauge-high",
+          "title": "Faster Submissions",
+          "desc": "Cut the metadata step from minutes to seconds and keep your upload pace high."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Stock Content Contributors",
+          "desc": "Prepare titles and keywords for large batches of images, footage, or vectors before submitting them."
+        },
+        {
+          "title": "Marketplace Sellers",
+          "desc": "Create consistent listing titles and search keywords across many products."
+        },
+        {
+          "title": "Content Creators",
+          "desc": "Draft titles and keyword ideas for posts and uploads without leaving the page."
+        },
+        {
+          "title": "Agencies and Teams",
+          "desc": "Give everyone the same fast starting point so metadata quality stays consistent."
+        }
+      ],
+      "howToUse": [
+        {
+          "step": "01",
+          "title": "Install the Extension",
+          "description": "Add the extension to your browser after receiving it from the admin."
+        },
+        {
+          "step": "02",
+          "title": "Open Your Working Page",
+          "description": "Go to the page or form where you normally enter titles and keywords."
+        },
+        {
+          "step": "03",
+          "title": "Generate Title and Keywords",
+          "description": "Trigger the generator and receive a suggested title and keyword list."
+        },
+        {
+          "step": "04",
+          "title": "Review and Edit",
+          "description": "Adjust the wording, remove anything irrelevant, and keep what fits."
+        },
+        {
+          "step": "05",
+          "title": "Apply and Submit",
+          "description": "Use the final title and keywords in your form and move on to the next item."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Tool Type",
+          "value": "Browser Extension"
+        },
+        {
+          "label": "Output",
+          "value": "Titles and keyword lists"
+        },
+        {
+          "label": "Workflow",
+          "value": "Generate, review, edit, apply"
+        },
+        {
+          "label": "Best For",
+          "value": "Repetitive upload and listing work"
+        },
+        {
+          "label": "Control",
+          "value": "All suggestions remain editable"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the extension"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What does this extension generate?",
+          "a": "It generates a descriptive title and a list of relevant keywords that you can review and use for your uploads or listings."
+        },
+        {
+          "q": "Do I have to accept the generated text?",
+          "a": "No. Every title and keyword list is a starting point that you can edit freely before using it."
+        },
+        {
+          "q": "Why use an extension instead of a separate website?",
+          "a": "An extension works next to the page you are already using, so you avoid constant copying, pasting, and switching between tabs."
+        },
+        {
+          "q": "Who is it most useful for?",
+          "a": "Anyone who writes metadata repeatedly, such as stock contributors, marketplace sellers, and content creators."
+        },
+        {
+          "q": "How do I get the extension?",
+          "a": "It is not public yet. Use the Contact Admin button to message Imran on Facebook and request it."
+        }
+      ]
+    },
+    "links": {
+      "detail": "./tools/auto-keyword-title-generator-extension.html",
+      "contact": "https://www.facebook.com/iamimranai"
+    }
+  },
+  {
+    "id": "auto-muse-approver-extension",
+    "name": "ImranAI Auto Muse Approver Extension",
+    "description": "Browser extension that automates the repetitive approve steps in your Muse workflow, so long review queues can be cleared faster while you stay in control of when it runs.",
+    "category": "automation",
+    "categoryName": "Content Automation",
+    "status": "EXTENSION",
+    "statusClass": "status-ext",
+    "icon": "fa-solid fa-circle-check",
+    "tags": [
+      "Browser Extension",
+      "Auto Approve",
+      "Muse Workflow",
+      "Automation"
+    ],
+    "fullDetails": {
+      "subtitle": "Automate Repetitive Muse Approval Steps in Your Browser",
+      "overview": "ImranAI Auto Muse Approver is a browser extension that handles the repetitive approve actions in your Muse workflow. It is built for people who face long queues and want to spend less time on the same click again and again.",
+      "longDescription": [
+        "When a workflow asks you to approve item after item, the work is simple but endless. Each approval takes only a moment, yet a long queue can eat a large part of the day. The Auto Muse Approver extension takes over that repetition so the queue moves faster.",
+        "It runs inside your browser, in the same session you already use, and you decide when it starts and when it stops. You are not handing over control: you can begin a run, watch it work, pause it, and step back in whenever something needs a human decision.",
+        "The aim is simple: less repetitive clicking, a faster queue, and more time for the work that actually needs your attention."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-forward-fast",
+          "title": "Faster Queue Clearing",
+          "desc": "Move through long approval queues much faster than manual clicking."
+        },
+        {
+          "icon": "fa-solid fa-circle-play",
+          "title": "Start and Stop Control",
+          "desc": "You decide when the extension runs and when it stops, with the ability to pause at any time."
+        },
+        {
+          "icon": "fa-brands fa-chrome",
+          "title": "Runs in Your Browser",
+          "desc": "Works in the browser session you already use, with no separate software to manage."
+        },
+        {
+          "icon": "fa-solid fa-hand",
+          "title": "Human in the Loop",
+          "desc": "Step in whenever an item needs your own judgment, then let the extension continue."
+        },
+        {
+          "icon": "fa-solid fa-clock",
+          "title": "Saves Hours of Clicking",
+          "desc": "Replace repetitive manual steps and get your time back for higher-value work."
+        },
+        {
+          "icon": "fa-solid fa-puzzle-piece",
+          "title": "Lightweight Extension",
+          "desc": "A simple add-on that fits into your daily routine without changing how you work."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Heavy Review Queues",
+          "desc": "Work through large numbers of pending items without clicking approve one at a time."
+        },
+        {
+          "title": "Daily Routine Tasks",
+          "desc": "Hand off the same approval routine you repeat every day and focus on the exceptions."
+        },
+        {
+          "title": "Busy Contributors",
+          "desc": "Keep your workflow moving while you spend your attention on creating, not clicking."
+        },
+        {
+          "title": "Team Operations",
+          "desc": "Give team members a consistent, faster way to handle the same approval step."
+        }
+      ],
+      "howToUse": [
+        {
+          "step": "01",
+          "title": "Install the Extension",
+          "description": "Add the extension to your browser after receiving it from the admin."
+        },
+        {
+          "step": "02",
+          "title": "Open Your Muse Workflow Page",
+          "description": "Sign in as usual and open the page where your approval queue appears."
+        },
+        {
+          "step": "03",
+          "title": "Start the Approver",
+          "description": "Turn the extension on to begin working through the queue."
+        },
+        {
+          "step": "04",
+          "title": "Monitor and Pause When Needed",
+          "description": "Watch progress, and pause the extension whenever an item needs your own decision."
+        },
+        {
+          "step": "05",
+          "title": "Stop When the Queue Is Done",
+          "description": "Turn the extension off once the queue is cleared and review the results."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Tool Type",
+          "value": "Browser Extension"
+        },
+        {
+          "label": "Purpose",
+          "value": "Automate repetitive approve actions"
+        },
+        {
+          "label": "Control",
+          "value": "Manual start, pause, and stop"
+        },
+        {
+          "label": "Runs In",
+          "value": "Your own signed-in browser session"
+        },
+        {
+          "label": "Best For",
+          "value": "Long, repetitive approval queues"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the extension"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What does the Auto Muse Approver do?",
+          "a": "It automates the repetitive approve steps in your Muse workflow so a long queue takes much less manual clicking."
+        },
+        {
+          "q": "Am I still in control?",
+          "a": "Yes. You choose when it starts, you can pause it at any time, and you can step in whenever an item needs your attention."
+        },
+        {
+          "q": "Does it need separate software?",
+          "a": "No. It is a browser extension that runs in the browser session you already use."
+        },
+        {
+          "q": "Who is it for?",
+          "a": "Anyone who has to approve a large number of items regularly and wants to spend less time on repetitive clicking."
+        },
+        {
+          "q": "How do I get the extension?",
+          "a": "It is not public yet. Use the Contact Admin button to message Imran on Facebook and request it."
+        }
+      ]
+    },
+    "links": {
+      "detail": "./tools/auto-muse-approver-extension.html",
+      "contact": "https://www.facebook.com/iamimranai"
+    }
+  },
+  {
+    "id": "bulk-phone-controller",
+    "name": "ImranAI Bulk Phone Controller",
+    "description": "Control many phones from one computer at the same time: mirror taps and actions across devices, run the same task on every phone, and manage a whole device group from a single screen.",
+    "category": "automation",
+    "categoryName": "Content Automation",
+    "status": "NEW",
+    "statusClass": "status-new",
+    "icon": "fa-solid fa-mobile-screen-button",
+    "tags": [
+      "Multi-Device",
+      "Phone Control",
+      "Bulk Automation",
+      "Device Management"
+    ],
+    "fullDetails": {
+      "subtitle": "Manage and Operate Multiple Phones From a Single Computer",
+      "overview": "ImranAI Bulk Phone Controller lets you operate a whole group of phones from one computer. Instead of picking up each device in turn, you see them together, send the same actions to all of them, and keep a group of phones running as one coordinated setup.",
+      "longDescription": [
+        "Managing several phones by hand is slow and tiring. The same tap, the same swipe, and the same app launch have to be repeated on every device, one after another. Bulk Phone Controller changes that by putting your connected phones in one place and letting you act on all of them at once.",
+        "You can work on a single phone when you need precision, or switch to group control to send the same action to every connected device together. That makes repetitive routines, such as opening an app, navigating to a screen, or running the same steps on each phone, dramatically faster.",
+        "It is designed for people who run many devices side by side and want a simple, organized way to keep them under control from a desktop."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-display",
+          "title": "Single-Screen Overview",
+          "desc": "See all of your connected phones together instead of handling each device separately."
+        },
+        {
+          "icon": "fa-solid fa-arrows-split-up-and-left",
+          "title": "Group Control",
+          "desc": "Send the same tap, swipe, or action to every selected phone at the same time."
+        },
+        {
+          "icon": "fa-solid fa-hand-pointer",
+          "title": "Single-Device Control",
+          "desc": "Switch to one phone whenever you need to work on it precisely."
+        },
+        {
+          "icon": "fa-solid fa-list-check",
+          "title": "Repeatable Task Runs",
+          "desc": "Run the same routine across many phones instead of repeating it by hand."
+        },
+        {
+          "icon": "fa-solid fa-object-group",
+          "title": "Device Groups",
+          "desc": "Select all phones or just a chosen few, depending on the job."
+        },
+        {
+          "icon": "fa-solid fa-computer",
+          "title": "Desktop Convenience",
+          "desc": "Use your keyboard and mouse instead of working on many small screens."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Multi-Device Testing",
+          "desc": "Check how an app or page behaves on several phones at once, without picking each one up."
+        },
+        {
+          "title": "Repetitive Phone Routines",
+          "desc": "Run the same steps across a whole group of devices in one go."
+        },
+        {
+          "title": "App and Content Operations",
+          "desc": "Keep many phones in the same state by sending identical actions to all of them."
+        },
+        {
+          "title": "Small Device Farms",
+          "desc": "Manage a rack of phones from a single desktop in an organized way."
+        }
+      ],
+      "howToUse": [
+        {
+          "step": "01",
+          "title": "Connect Your Phones",
+          "description": "Connect the phones you want to manage so they appear in the controller."
+        },
+        {
+          "step": "02",
+          "title": "Review the Device List",
+          "description": "Confirm that every phone is detected and shows as ready."
+        },
+        {
+          "step": "03",
+          "title": "Select a Device Group",
+          "description": "Choose all phones or a smaller group for the task."
+        },
+        {
+          "step": "04",
+          "title": "Send Actions to the Group",
+          "description": "Tap, swipe, or run a routine and watch it repeat across every selected phone."
+        },
+        {
+          "step": "05",
+          "title": "Fine-Tune Individual Phones",
+          "description": "Switch to a single device to fix or adjust anything that needs special attention."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Tool Type",
+          "value": "Multi-Device Phone Controller"
+        },
+        {
+          "label": "Controls",
+          "value": "Many phones from one computer"
+        },
+        {
+          "label": "Modes",
+          "value": "Group control and single-device control"
+        },
+        {
+          "label": "Best For",
+          "value": "Repetitive routines and device testing"
+        },
+        {
+          "label": "Interface",
+          "value": "Desktop keyboard and mouse"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the Bulk Phone Controller?",
+          "a": "It is a tool that lets you control many phones from one computer, either together as a group or one at a time."
+        },
+        {
+          "q": "Can I send the same action to every phone?",
+          "a": "Yes. Group control sends the same action to all selected phones at once."
+        },
+        {
+          "q": "Can I still control one phone on its own?",
+          "a": "Yes. You can switch to a single device whenever you need to work on it individually."
+        },
+        {
+          "q": "What is it useful for?",
+          "a": "It saves time on repetitive routines, multi-device testing, and managing a group of phones side by side."
+        },
+        {
+          "q": "How do I get this tool?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ]
+    },
+    "links": {
+      "detail": "./tools/bulk-phone-controller.html",
+      "contact": "https://www.facebook.com/iamimranai"
+    }
+  },
+  {
+    "id": "bulk-image-editing-studio",
+    "name": "ImranAI Bulk Image Editing Studio",
+    "description": "Full-featured batch image editing studio for applying resizing, cropping, color correction, watermarks, and format conversion to entire folders of images in one run.",
+    "category": "bulk-tools",
+    "categoryName": "Bulk & Image Tools",
+    "status": "NEW",
+    "statusClass": "status-new",
+    "icon": "fa-solid fa-images",
+    "tags": [
+      "Batch Editing",
+      "Resize & Crop",
+      "Watermark",
+      "Format Convert"
+    ],
+    "fullDetails": {
+      "subtitle": "Professional Batch Editing for Large Image Collections",
+      "overview": "ImranAI Bulk Image Editing Studio is the complete batch image editor in the toolkit. Set your edits once, apply them to a whole folder of images, and export the finished set in one run instead of opening and saving each picture manually.",
+      "longDescription": [
+        "Editing images one at a time does not scale. When you have dozens or thousands of pictures that all need the same treatment, the right approach is to define the edits once and let the tool apply them to everything. That is what the Bulk Image Editing Studio is built to do.",
+        "The studio covers the edits people reach for most often: resizing and cropping to exact dimensions, adjusting brightness, contrast, and color, adding watermarks or logos, and converting between common image formats. You can combine several of these into a single recipe and run it across an entire folder.",
+        "It is the full-power option for demanding jobs, with more controls and finer adjustment than the Lite edition, so large collections come out consistent, clean, and ready to publish or deliver."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-up-right-and-down-left-from-center",
+          "title": "Batch Resize and Crop",
+          "desc": "Bring every image to the same size, ratio, or crop in one run."
+        },
+        {
+          "icon": "fa-solid fa-sliders",
+          "title": "Color and Light Adjustment",
+          "desc": "Fine-tune brightness, contrast, and color so a whole set looks consistent."
+        },
+        {
+          "icon": "fa-solid fa-stamp",
+          "title": "Watermark and Logo Overlay",
+          "desc": "Place a watermark or logo on every image with consistent position and size."
+        },
+        {
+          "icon": "fa-solid fa-file-export",
+          "title": "Format Conversion",
+          "desc": "Convert whole folders between common image formats while exporting."
+        },
+        {
+          "icon": "fa-solid fa-wand-magic-sparkles",
+          "title": "Reusable Edit Recipes",
+          "desc": "Combine several edits into one recipe and reuse it on the next batch."
+        },
+        {
+          "icon": "fa-solid fa-eye",
+          "title": "Preview Before You Run",
+          "desc": "Check the result on a sample image first, then apply it to the entire folder."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Product and Listing Photos",
+          "desc": "Standardize the size, background brightness, and format of a full catalog of product images."
+        },
+        {
+          "title": "Stock and Portfolio Contributors",
+          "desc": "Prepare large collections of images for submission with consistent dimensions and format."
+        },
+        {
+          "title": "Social and Marketing Content",
+          "desc": "Resize and watermark a campaign set for several platforms in one pass."
+        },
+        {
+          "title": "Photographers and Studios",
+          "desc": "Apply the same finishing edits to an entire shoot before delivery."
+        }
+      ],
+      "howToUse": [
+        {
+          "step": "01",
+          "title": "Add Your Images",
+          "description": "Load a folder or a selection of images into the studio."
+        },
+        {
+          "step": "02",
+          "title": "Build Your Edit Recipe",
+          "description": "Choose resize, crop, color adjustment, watermark, and format settings."
+        },
+        {
+          "step": "03",
+          "title": "Preview on a Sample",
+          "description": "Check the look on one image and adjust until it is right."
+        },
+        {
+          "step": "04",
+          "title": "Run the Batch",
+          "description": "Apply the recipe to every image and let the studio process the whole set."
+        },
+        {
+          "step": "05",
+          "title": "Export and Deliver",
+          "description": "Save the finished images to your output folder, ready to publish or send."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Tool Type",
+          "value": "Batch Image Editor (Full Edition)"
+        },
+        {
+          "label": "Edits",
+          "value": "Resize, crop, color, watermark, convert"
+        },
+        {
+          "label": "Input",
+          "value": "Folders and image selections"
+        },
+        {
+          "label": "Workflow",
+          "value": "Recipe, preview, batch run, export"
+        },
+        {
+          "label": "Originals",
+          "value": "Source images are kept untouched"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the Bulk Image Editing Studio?",
+          "a": "It is the full batch image editor in the toolkit, designed to apply the same edits to a whole folder of images at once."
+        },
+        {
+          "q": "What edits can it apply?",
+          "a": "Common batch edits such as resizing, cropping, color and light adjustment, watermarking, and format conversion."
+        },
+        {
+          "q": "Will my original images be overwritten?",
+          "a": "No. Edited images are exported separately so your originals stay as they are."
+        },
+        {
+          "q": "How is it different from the Lite edition?",
+          "a": "The Studio is the full-power edition with more controls for demanding jobs, while Lite is a simpler, faster option for quick edits."
+        },
+        {
+          "q": "How do I get access?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ]
+    },
+    "links": {
+      "detail": "./tools/bulk-image-editing-studio.html",
+      "contact": "https://www.facebook.com/iamimranai"
+    }
+  },
+  {
+    "id": "bulk-image-editor-lite",
+    "name": "ImranAI Bulk Image Editor Lite",
+    "description": "Lightweight, fast batch image editor for quick jobs: resize, crop, rotate, and convert whole folders of images in a few clicks with a simple, uncluttered interface.",
+    "category": "bulk-tools",
+    "categoryName": "Bulk & Image Tools",
+    "status": "NEW",
+    "statusClass": "status-new",
+    "icon": "fa-solid fa-image",
+    "tags": [
+      "Lite Edition",
+      "Quick Resize",
+      "Batch Convert",
+      "Simple UI"
+    ],
+    "fullDetails": {
+      "subtitle": "Fast, Simple Batch Image Editing for Everyday Jobs",
+      "overview": "ImranAI Bulk Image Editor Lite is the quick, no-fuss edition of the batch editor. It keeps the most useful bulk actions and removes the complexity, so everyday image jobs take a few clicks instead of a long setup.",
+      "longDescription": [
+        "Not every job needs a full editing studio. Often you just need to shrink a folder of photos, crop them to the same shape, rotate a few, or convert them to another format. Bulk Image Editor Lite is built for those quick, common tasks.",
+        "The interface is deliberately simple. You add your images, choose a small set of actions, and run the batch. There are fewer options to learn and fewer decisions to make, which means you can get from a messy folder to a clean, consistent set in very little time.",
+        "It is also light on system resources, so it runs comfortably on modest computers. When you later need more advanced controls such as color correction or watermarking, the full Bulk Image Editing Studio is there for the bigger jobs."
+      ],
+      "features": [
+        {
+          "icon": "fa-solid fa-bolt",
+          "title": "Quick to Learn and Use",
+          "desc": "A clean, uncluttered interface that gets you from folder to finished images in a few clicks."
+        },
+        {
+          "icon": "fa-solid fa-compress",
+          "title": "Batch Resize",
+          "desc": "Shrink or scale an entire folder of images to the dimensions you need."
+        },
+        {
+          "icon": "fa-solid fa-crop-simple",
+          "title": "Batch Crop and Rotate",
+          "desc": "Give every image the same crop shape, and rotate those that need it."
+        },
+        {
+          "icon": "fa-solid fa-repeat",
+          "title": "Format Conversion",
+          "desc": "Convert a whole folder to another common image format in one run."
+        },
+        {
+          "icon": "fa-solid fa-feather",
+          "title": "Lightweight Performance",
+          "desc": "Runs smoothly even on modest computers and handles large folders without fuss."
+        },
+        {
+          "icon": "fa-solid fa-shield-halved",
+          "title": "Originals Stay Safe",
+          "desc": "Edited images are saved separately, leaving your source files untouched."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Quick Photo Prep",
+          "desc": "Resize a folder of photos for email, upload, or web use in a moment."
+        },
+        {
+          "title": "Consistent Thumbnails",
+          "desc": "Crop and scale many images to the same size and shape."
+        },
+        {
+          "title": "Format Switching",
+          "desc": "Convert a set of images to the format a platform or client requires."
+        },
+        {
+          "title": "Everyday Office Tasks",
+          "desc": "Handle common bulk image jobs without learning a complex editor."
+        }
+      ],
+      "howToUse": [
+        {
+          "step": "01",
+          "title": "Add Your Images",
+          "description": "Choose the folder or images you want to edit."
+        },
+        {
+          "step": "02",
+          "title": "Pick the Actions",
+          "description": "Select resize, crop, rotate, or convert, and set simple values."
+        },
+        {
+          "step": "03",
+          "title": "Choose the Output Folder",
+          "description": "Decide where the finished images should be saved."
+        },
+        {
+          "step": "04",
+          "title": "Run the Batch",
+          "description": "Start the job and let the editor process every image."
+        },
+        {
+          "step": "05",
+          "title": "Check and Use Your Images",
+          "description": "Open the output folder and use your finished set."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Tool Type",
+          "value": "Batch Image Editor (Lite Edition)"
+        },
+        {
+          "label": "Edits",
+          "value": "Resize, crop, rotate, convert"
+        },
+        {
+          "label": "Interface",
+          "value": "Simple, minimal, few settings"
+        },
+        {
+          "label": "Performance",
+          "value": "Lightweight and fast"
+        },
+        {
+          "label": "Originals",
+          "value": "Source images are kept untouched"
+        },
+        {
+          "label": "Access",
+          "value": "Contact admin to get the tool"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is Bulk Image Editor Lite?",
+          "a": "It is a lightweight batch image editor for quick, common jobs such as resizing, cropping, rotating, and converting folders of images."
+        },
+        {
+          "q": "How is it different from the Bulk Image Editing Studio?",
+          "a": "Lite is simpler and faster for everyday tasks. The Studio is the full edition with more controls for demanding projects."
+        },
+        {
+          "q": "Does it overwrite my original images?",
+          "a": "No. Finished images are saved to a separate output folder."
+        },
+        {
+          "q": "Is it hard to learn?",
+          "a": "No. The interface is intentionally simple, with only the most useful actions and a few settings."
+        },
+        {
+          "q": "How do I get it?",
+          "a": "There is no public web app yet. Use the Contact Admin button to message Imran on Facebook and request access."
+        }
+      ]
+    },
+    "links": {
+      "detail": "./tools/bulk-image-editor-lite.html",
+      "contact": "https://www.facebook.com/iamimranai"
     }
   }
 ]
